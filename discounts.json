@@ -1,5 +1,339 @@
 {
-  "updatedAt": "23.12.2026, 13:13:57",
-  "count": 0,
-  "items": []
+  "updatedAt": "23.12.2026, 13:26:25",
+  "count": 37,
+  "items": [
+    {
+      "store": "АТБ",
+      "title": "Ігpашка Сквiш з новоpiчним дизайном, в асортименті",
+      "oldPrice": 66.9,
+      "newPrice": 32.9,
+      "discount": 51,
+      "image": "",
+      "url": "https://atbmarket.com/product/igraska-skvis-z-novoricnim-dizajnom-art-bzsq2302-2-3-7"
+    },
+    {
+      "store": "АТБ",
+      "title": "Морозиво 150 г Три Ведмеді \"love&caramel\" двошарове ваф.ріжок п/ет",
+      "oldPrice": 85.6,
+      "newPrice": 45.9,
+      "discount": 46,
+      "image": "",
+      "url": "https://atbmarket.com/product/morozivo-150-g-tri-vedmedi-lovecaramel-dvosarove-vafrizok-pet"
+    },
+    {
+      "store": "АТБ",
+      "title": "Цукерки 70 г Рошен Yummi Gummi Sour Belts желейні",
+      "oldPrice": 35.9,
+      "newPrice": 19.7,
+      "discount": 45,
+      "image": "",
+      "url": "https://atbmarket.com/product/cukerki-70-g-rosen-yummi-gummi-sour-belts-zelejni"
+    },
+    {
+      "store": "АТБ",
+      "title": "Напій винний 0,75 л Fratelli Rosato газований напівсолодкий рожевий 6 - 6,9 % ск/бут",
+      "oldPrice": 230.7,
+      "newPrice": 129.9,
+      "discount": 44,
+      "image": "",
+      "url": "https://atbmarket.com/product/napij-vinnij-075-l-fratelli-rosato-gazovanij-napivsolodkij-rozevij-6-69-skbut"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пиво 1,96 л Holsten Pilsener світлe ПЕТ",
+      "oldPrice": 114.9,
+      "newPrice": 64.5,
+      "discount": 44,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-196-l-holsten-pilsener-svitle-pet"
+    },
+    {
+      "store": "АТБ",
+      "title": "Прикраса новорічна з LED-підсвічуванням, арт. BZXT25190",
+      "oldPrice": 69.9,
+      "newPrice": 39.9,
+      "discount": 43,
+      "image": "",
+      "url": "https://atbmarket.com/product/prikrasa-novoricna-z-led-pidsvicuvannam-art-bzxt25190"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %",
+      "oldPrice": 84.9,
+      "newPrice": 50.5,
+      "discount": 41,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46"
+    },
+    {
+      "store": "АТБ",
+      "title": "Каpнавальна шапка \"Звipята\", в асортименті",
+      "oldPrice": 169,
+      "newPrice": 99.9,
+      "discount": 41,
+      "image": "",
+      "url": "https://atbmarket.com/product/karnavalna-sapka-zvirata-art-mlgs-210300"
+    },
+    {
+      "store": "АТБ",
+      "title": "Шапка дитяча з вушками, арт. ZDKAT-260147.48",
+      "oldPrice": 199,
+      "newPrice": 119,
+      "discount": 40,
+      "image": "",
+      "url": "https://atbmarket.com/product/sapka-ditaca-z-vuskami-art-zdkat-26014748"
+    },
+    {
+      "store": "АТБ",
+      "title": "Конструктор дитячий \"Робот - Автомобіль\", арт. JYBR2312693.94.95.96",
+      "oldPrice": 89.9,
+      "newPrice": 54.9,
+      "discount": 39,
+      "image": "",
+      "url": "https://atbmarket.com/product/konstruktor-ditacij-robot-avtomobil-art-jybr2312693949596"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пиво 2,25 л Чернігівське Світле ПЕТ",
+      "oldPrice": 120.3,
+      "newPrice": 74.9,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-225-l-cernigivske-svitle-pet"
+    },
+    {
+      "store": "АТБ",
+      "title": "Набір наліпок 2 аркуші 235*150мм, арт.per",
+      "oldPrice": 39.9,
+      "newPrice": 24.9,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/nabir-nalipok-2-arkusi-235150mm-artper"
+    },
+    {
+      "store": "АТБ",
+      "title": "Сережки карнавальні новорічні 2 пари, арт. BZXT25242-43",
+      "oldPrice": 79.9,
+      "newPrice": 49.9,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/serezki-karnavalni-novoricni-2-pari-art-bzxt25242-43"
+    },
+    {
+      "store": "АТБ",
+      "title": "Салатник керамічний, арт.YMCM251217-11",
+      "oldPrice": 79.9,
+      "newPrice": 49.9,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/salatnik-keramicnij-artymcm251217-11"
+    },
+    {
+      "store": "АТБ",
+      "title": "Диcпeнcep для миючого заcобу з губкою",
+      "oldPrice": 79.9,
+      "newPrice": 49.9,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/dicpencep-dla-miucogo-zacobu-z-gubkou"
+    },
+    {
+      "store": "АТБ",
+      "title": "Інвертор Livoltek гібридний 10 кВт 1 шт.,арт. HP3-10KD1",
+      "oldPrice": 79999,
+      "newPrice": 49999,
+      "discount": 38,
+      "image": "",
+      "url": "https://atbmarket.com/product/invertor-livoltek-gibridnij-10-kvt-1-start-hp3-10kd1"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пивo 1,12 л Львівськe М'яке ПЕТ",
+      "oldPrice": 75.9,
+      "newPrice": 47.9,
+      "discount": 37,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-112-l-lvivske-make-pet"
+    },
+    {
+      "store": "АТБ",
+      "title": "Ковбаса Добров УКРАЇНСЬКА в/к",
+      "oldPrice": 779.99,
+      "newPrice": 505.89,
+      "discount": 35,
+      "image": "",
+      "url": "https://atbmarket.com/product/kovbasa-dobrov-ukrainska-vk"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пивo 1,12 л Львівськe Різдвянe тeмнe пaстepизoвaнe ПЕТ",
+      "oldPrice": 78.9,
+      "newPrice": 50.9,
+      "discount": 35,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-112-l-lvivske-rizdvane-temne-pastepizovane-pet"
+    },
+    {
+      "store": "АТБ",
+      "title": "Пивo 0,5 л Carlsberg світлe ж/б",
+      "oldPrice": 51.9,
+      "newPrice": 33.5,
+      "discount": 35,
+      "image": "",
+      "url": "https://atbmarket.com/product/pivo-05-l-carlsberg-svitle-zb"
+    },
+    {
+      "store": "АТБ",
+      "title": "Чай 100г De Luxe Foods&Goods Selected чорний цейлонський середній лист Пекое",
+      "oldPrice": 79.9,
+      "newPrice": 55.9,
+      "discount": 30,
+      "image": "",
+      "url": "https://atbmarket.com/product/caj-100g-de-luxe-foodsgoods-selected-cornij-cejlonskij-serednij-list-pekoe"
+    },
+    {
+      "store": "АТБ",
+      "title": "Сир напівтвердий 135 г Mlekpol Гауда 45% тертий газ/yпак Польща",
+      "oldPrice": 85.9,
+      "newPrice": 59.9,
+      "discount": 30,
+      "image": "",
+      "url": "https://atbmarket.com/product/sir-napivtverdij-135-g-mlekpol-gauda-45-tertij-gazypak-polsa"
+    },
+    {
+      "store": "АТБ",
+      "title": "Алкогольний напій з ромом 0,7л The Colonist Spiced Black 40%",
+      "oldPrice": 377.9,
+      "newPrice": 263.9,
+      "discount": 30,
+      "image": "",
+      "url": "https://atbmarket.com/product/alkogolnij-napij-z-romom-07l-the-colonist-spiced-black-40"
+    },
+    {
+      "store": "АТБ",
+      "title": "Сир плавлений 150г пастоподібний Mlekpol Norwegian taste з додаванням лосося та кропу 52%, Польща",
+      "oldPrice": 96.9,
+      "newPrice": 69.9,
+      "discount": 28,
+      "image": "",
+      "url": "https://atbmarket.com/product/sir-plavlenij-150g-pastopodibnij-mlekpol-norwegian-taste-z-dodavannam-lososa-ta-kropu-52-polsa"
+    },
+    {
+      "store": "АТБ",
+      "title": "Віскі купажований шотландський 0,7 л Back to black ,40% ск/бут",
+      "oldPrice": 385.9,
+      "newPrice": 285.9,
+      "discount": 26,
+      "image": "",
+      "url": "https://atbmarket.com/product/viski-kupazovanij-sotlandskij-07-l-back-to-black-40-skbut"
+    },
+    {
+      "store": "АТБ",
+      "title": "Набip пoдаpункoвий 560г Roshen Різдвяний Ярмарок к/уп",
+      "oldPrice": 299.9,
+      "newPrice": 224.9,
+      "discount": 25,
+      "image": "",
+      "url": "https://atbmarket.com/product/nabip-podapunkovij-560g-roshen-rizdvanij-armarok-kup"
+    },
+    {
+      "store": "АТБ",
+      "title": "Банан",
+      "oldPrice": 79.9,
+      "newPrice": 64.9,
+      "discount": 19,
+      "image": "",
+      "url": "https://atbmarket.com/product/banan-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Гранат",
+      "oldPrice": 134.95,
+      "newPrice": 109.95,
+      "discount": 19,
+      "image": "",
+      "url": "https://atbmarket.com/product/granat-1gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Ківі",
+      "oldPrice": 109.89,
+      "newPrice": 89.95,
+      "discount": 18,
+      "image": "",
+      "url": "https://atbmarket.com/product/kivi-vagove-1gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Клементин 1 гат",
+      "oldPrice": 94.95,
+      "newPrice": 79.9,
+      "discount": 16,
+      "image": "",
+      "url": "https://atbmarket.com/product/klementin-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Авокадо вагове 1 гат",
+      "oldPrice": 199.95,
+      "newPrice": 169.95,
+      "discount": 15,
+      "image": "",
+      "url": "https://atbmarket.com/product/avokado-vagove-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Апельсин",
+      "oldPrice": 85.9,
+      "newPrice": 74.95,
+      "discount": 13,
+      "image": "",
+      "url": "https://atbmarket.com/product/apelsin-vag-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Перець солодкий червоний",
+      "oldPrice": 218.9,
+      "newPrice": 199.95,
+      "discount": 9,
+      "image": "",
+      "url": "https://atbmarket.com/product/perec-solodkij-cervonij-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Виноград синій",
+      "oldPrice": 109.95,
+      "newPrice": 99.89,
+      "discount": 9,
+      "image": "",
+      "url": "https://atbmarket.com/product/vinograd-sinij-1-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Мандарини",
+      "oldPrice": 85.95,
+      "newPrice": 79.9,
+      "discount": 7,
+      "image": "",
+      "url": "https://atbmarket.com/product/mandarini-1gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Мандарин Нова",
+      "oldPrice": 85.95,
+      "newPrice": 79.9,
+      "discount": 7,
+      "image": "",
+      "url": "https://atbmarket.com/product/mandarin-nova-vag-41-gat"
+    },
+    {
+      "store": "АТБ",
+      "title": "Авокадо Хаас вагове 1 гат",
+      "oldPrice": 199.95,
+      "newPrice": 189.95,
+      "discount": 5,
+      "image": "",
+      "url": "https://atbmarket.com/product/avokado-haas-vagove-1-gat"
+    }
+  ]
 }
