@@ -39,3 +39,11 @@ jobs:
           git add discounts.json
           git commit -m "Оновлення знижок" || exit 0
           git push
+      - name: Збереження оновленого discounts.json
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add discounts.json
+          git commit -m "Оновлення знижок" || exit 0
+          git pull --rebase
+          git push
