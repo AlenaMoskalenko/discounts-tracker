@@ -1,0 +1,42 @@
+name: Update Discounts Daily
+
+on:
+  schedule:
+    # Запуск щодня о 06:30 UTC (це 08:30 за київським часом взимку)
+    - cron: '30 6 * * *'
+  workflow_dispatch: # Дозволяє запускати вручну кнопкою в інтерфейсі GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Завантаження коду
+        uses: actions/checkout@v4
+
+      - name: Налаштування Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Встановлення залежностей та браузера Playwright
+        run: |
+          npm install
+          npx playwright install chromium --with-deps
+
+      - name: Запуск збору знижок
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: npm run scrape
+
+      - name: Збереження оновленого discounts.json у репозиторій
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add discounts.json
+          git commit -m "Оновлення знижок" || exit 0
+          git push
