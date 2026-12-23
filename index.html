@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моніторинг знижок: АТБ, Сільпо, Фора, Novus</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f3f4f6; color: #1f2937; }
+    header { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 10; padding: 16px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+    h1 { font-size: 22px; font-weight: 700; }
+    #lastUpdated { font-size: 12px; color: #6b7280; margin-top: 4px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn { border: none; padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; background: #e5e7eb; color: #374151; transition: 0.2s; }
+    .filter-btn:hover { background: #d1d5db; }
+    .filter-btn.active { background: #2563eb; color: #fff; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; }
+    input, select { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; background: #fff; }
+    input { flex: 1; min-width: 220px; }
+    main { padding: 20px 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+    .card { background: #fff; border-radius: 12px; padding: 12px; text-decoration: none; color: inherit; box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s, box-shadow 0.15s; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .badge-store { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; color: #fff; }
+    .store-АТБ { background: #1e40af; }
+    .store-Сільпо { background: #f97316; }
+    .store-Фора { background: #dc2626; }
+    .store-Novus { background: #16a34a; }
+    .badge-discount { background: #fee2e2; color: #b91c1c; font-size: 12px; font-weight: 800; padding: 3px 7px; border-radius: 6px; }
+    .img-box { height: 140px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; overflow: hidden; }
+    .img-box img { max-height: 100%; max-width: 100%; object-fit: contain; }
+    .title { font-size: 14px; line-height: 1.35; height: 38px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 10px; }
+    .prices { display: flex; align-items: baseline; gap: 8px; }
+    .new-price { font-size: 18px; font-weight: 700; color: #dc2626; }
+    .old-price { font-size: 13px; color: #9ca3af; text-decoration: line-through; }
+    .empty { text-align: center; padding: 40px; color: #6b7280; display: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="top-bar">
+        <div>
+          <h1>🛒 Актуальні знижки</h1>
+          <p id="lastUpdated">Завантаження даних...</p>
+        </div>
+        <div class="filters" id="storeFilters">
+          <button data-store="ALL" class="filter-btn active">Всі</button>
+          <button data-store="АТБ" class="filter-btn">АТБ</button>
+          <button data-store="Сільпо" class="filter-btn">Сільпо</button>
+          <button data-store="Фора" class="filter-btn">Фора</button>
+          <button data-store="Novus" class="filter-btn">Novus</button>
+        </div>
+      </div>
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Пошук товару (напр. кава, масло, сир)...">
+        <select id="sortSelect">
+          <option value="discount">За розміром знижки (%)</option>
+          <option value="priceAsc">Від дешевших до дорожчих</option>
+          <option value="priceDesc">Від дорожчих до дешевших</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="grid" class="grid"></div>
+    <div id="emptyState" class="empty">Товарів за вашим запитом не знайдено.</div>
+  </main>
+
+  <script>
+    let allItems = [];
+    let currentStore = 'ALL';
+
+    async function loadData() {
+      try {
+        const res = await fetch('./discounts.json?t=' + Date.now());
+        const data = await res.json();
+        allItems = (data.items || []).filter(item => item.discount > 0 && item.discount < 95 && item.title);
+        document.getElementById('lastUpdated').innerText = `Оновлено: ${data.updatedAt} • Товарів: ${allItems.length}`;
+        render();
+      } catch (e) {
+        document.getElementById('lastUpdated').innerText = 'Помилка завантаження discounts.json';
+      }
+    }
+
+    function render() {
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      const sortBy = document.getElementById('sortSelect').value;
+
+      let filtered = allItems.filter(item => {
+        const matchStore = currentStore === 'ALL' || item.store === currentStore;
+        const matchQuery = item.title.toLowerCase().includes(query);
+        return matchStore && matchQuery;
+      });
+
+      if (sortBy === 'discount') filtered.sort((a, b) => b.discount - a.discount);
+      if (sortBy === 'priceAsc') filtered.sort((a, b) => a.newPrice - b.newPrice);
+      if (sortBy === 'priceDesc') filtered.sort((a, b) => b.newPrice - a.newPrice);
+
+      const grid = document.getElementById('grid');
+      const emptyState = document.getElementById('emptyState');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      grid.innerHTML = filtered.map(item => `
+        <a href="${item.url}" target="_blank" class="card">
+          <div>
+            <div class="card-header">
+              <span class="badge-store store-${item.store}">${item.store}</span>
+              <span class="badge-discount">-${item.discount}%</span>
+            </div>
+            <div class="img-box">
+              <img src="${item.image || 'https://placehold.co'}" alt="${item.title}" loading="lazy">
+            </div>
+            <div class="title">${item.title}</div>
+          </div>
+          <div class="prices">
+            <span class="new-price">${item.newPrice.toFixed(2)} ₴</span>
+            <span class="old-price">${item.oldPrice.toFixed(2)} ₴</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentStore = btn.dataset.store;
+        render();
+      });
+    });
+
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('sortSelect').addEventListener('change', render);
+
+    loadData();
+  </script>
+</body>
+</html>

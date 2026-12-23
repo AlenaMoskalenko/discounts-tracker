@@ -1,0 +1,13 @@
+{
+  "name": "ua-discounts-tracker",
+  "version": "1.0.0",
+  "description": "Збір знижок АТБ, Сільпо, Фора, Novus",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "playwright": "^1.48.0"
+  }
+}
