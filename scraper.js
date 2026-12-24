@@ -63,25 +63,53 @@ async function scrapeATB(ctx) {
     await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(1500);
-    const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
-      const img = c.querySelector('.catalog-item__img img');
-      const candidates = [img?.getAttribute('data-src'), img?.getAttribute('data-original'), img?.getAttribute('src')];
-      const rawImg = candidates.find(s => s && !s.startsWith('data:') && !s.includes('blank') && !s.includes('lazy')) || '';
-      return {
-        title: c.querySelector('.catalog-item__title a')?.innerText?.trim() || '',
-        n: parseFloat(c.querySelector('.product-price__top')?.getAttribute('value') || '0'),
-        o: parseFloat(c.querySelector('.product-price__bottom')?.getAttribute('value') || '0'),
-        image: rawImg ? new URL(rawImg, location.origin).href : '',
-        href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
-      };
-    }));
+    await page.waitForTimeout(2000);
+
+    const list = await page.evaluate(() => {
+      const cards = Array.from(document.querySelectorAll('.catalog-item'));
+      return cards.map(c => {
+        const img = c.querySelector('.catalog-item__img img');
+        const rawSrc = img?.getAttribute('data-src') || img?.getAttribute('src') || '';
+        let image = '';
+        if (rawSrc && !rawSrc.startsWith('data:') && !rawSrc.includes('blank')) {
+          image = rawSrc.startsWith('http') ? rawSrc : ('https://www.atbmarket.com' + (rawSrc.startsWith('/') ? '' : '/') + rawSrc);
+        }
+        return {
+          title: c.querySelector('.catalog-item__title a')?.innerText?.trim() || '',
+          n: parseFloat(c.querySelector('.product-price__top')?.getAttribute('value') || '0'),
+          o: parseFloat(c.querySelector('.product-price__bottom')?.getAttribute('value') || '0'),
+          image,
+          href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
+        };
+      });
+    });
+
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
       if (p.n > 0 && d > 0 && d < 90) {
         seen.add(p.title);
-        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: 'https://www.atbmarket.com' + p.href });
+        let finalImg = p.image;
+        // Конвертуємо перші 40 картинок АТБ прямо в base64-рядок всередині браузера
+        if (p.image && items.length < 40) {
+          try {
+            const b64 = await page.evaluate(async (imgUrl) => {
+              const res = await fetch(imgUrl);
+              if (!res.ok) return '';
+              const blob = await res.blob();
+              return await new Promise((resolve) => {
+                const reader = new FileReader();
+                reader.onloadend = () => resolve(reader.result);
+                reader.onerror = () => resolve('');
+                reader.readAsDataURL(blob);
+              });
+            }, p.image);
+            if (b64 && b64.startsWith('data:image')) {
+              finalImg = b64;
+            }
+          } catch (_) {}
+        }
+        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: finalImg, url: 'https://www.atbmarket.com' + p.href });
       }
     }
   } catch (e) { console.error('ATB:', e.message); } finally { await page.close(); }
