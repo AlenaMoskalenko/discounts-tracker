@@ -15,7 +15,6 @@ async function scroll(page) {
   }));
 }
 
-// Закриваємо будь-які спливаючі вікна вибору міста або кукі
 async function closePopups(page) {
   try {
     await page.keyboard.press('Escape');
@@ -37,7 +36,6 @@ async function scrapeNovus(ctx) {
     await closePopups(page);
     await scroll(page);
     const list = await page.evaluate(() => {
-      // Шукаємо картки товарів за посиланнями на продукти
       const links = Array.from(document.querySelectorAll('a[href*="/products/"]'));
       return links.map(a => {
         const card = a.closest('div[class*="Tile"], div[class*="card"], li') || a.parentElement;
@@ -98,6 +96,14 @@ async function scrapeSilpo(ctx) {
   return items;
 }
 
+async function scrapeATB(ctx) {
+  const page = await ctx.newPage(), items = [], seen = new Set();
+  try {
+    await page.goto('https://atbmarket.com', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.waitForTimeout(4000);
+    await closePopups(page);
+    await scroll(page);
+    await page.waitForTimeout(1500);
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
       const img = c.querySelector('.catalog-item__img img');
       const candidates = [img?.getAttribute('data-src'), img?.getAttribute('data-original'), img?.getAttribute('src')];
@@ -110,7 +116,6 @@ async function scrapeSilpo(ctx) {
         href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
       };
     }));
-
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
@@ -183,8 +188,6 @@ async function main() {
   console.log('Зібрано:', { Novus: novus.length, Silpo: silpo.length, ATB: atb.length, Fora: fora.length });
   fs.writeFileSync('discounts.json', JSON.stringify({ updatedAt: new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' }), count: all.length, items: all }, null, 2));
 
-  console.log('Telegram токен присутній:', Boolean(TG_BOT_TOKEN), 'Chat ID присутній:', Boolean(TG_CHAT_ID));
-
   if (TG_BOT_TOKEN && TG_CHAT_ID) {
     let matched = all.filter(i => WATCHLIST.some(w => i.title.toLowerCase().includes(w))).slice(0, 15);
     if (matched.length === 0) matched = all.slice(0, 10);
@@ -195,18 +198,18 @@ async function main() {
       ).join('\n\n');
 
       try {
-        await axios.post('telegram.org' + TG_BOT_TOKEN + '/sendMessage', {
-            chat_id: TG_CHAT_ID,
-            text: text,
-            parse_mode: 'HTML',
-            disable_web_page_preview: true
-     });
-            console.log('Успішно відправлено в Telegram!');
-            } catch (e) {
-            console.error('Помилка Telegram:', e.response?.data || e.message);
-            }
-            }
-            }
-            process.exit(0); // Гарантовано завершуємо процес, щоб не зависав
-            }
-            main();
+        await axios.post('https://telegram.org' + TG_BOT_TOKEN + '/sendMessage', {
+          chat_id: TG_CHAT_ID,
+          text: text,
+parse_mode: 'HTML',
+disable_web_page_preview: true
+});
+console.log('Успішно відправлено в Telegram!');
+} catch (e) {
+console.error('Помилка Telegram:', e.response?.data || e.message);
+}
+}
+}
+process.exit(0);
+}
+main();
