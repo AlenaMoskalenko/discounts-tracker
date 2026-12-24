@@ -6,12 +6,18 @@ const TG_BOT_TOKEN = (process.env.TG_BOT_TOKEN || '').trim();
 const TG_CHAT_ID = (process.env.TG_CHAT_ID || '').trim();
 const WATCHLIST = ['кава', 'масло', 'сир', 'лосось', 'філе', 'шоколад', 'ковбаса', 'молоко', 'чай', 'олія'];
 
+// Повільна плавна прокрутка, щоб встигли підвантажитися всі фотографії (lazy-load)
 async function scroll(page) {
   await page.evaluate(() => new Promise(r => {
-    let h = 0, t = setInterval(() => {
-      window.scrollBy(0, 600);
-      if ((h += 600) >= 3600) { clearInterval(t); r(); }
-    }, 250);
+    let h = 0;
+    const t = setInterval(() => {
+      window.scrollBy(0, 400);
+      h += 400;
+      if (h >= 4800) {
+        clearInterval(t);
+        r();
+      }
+    }, 350);
   }));
 }
 
@@ -31,35 +37,39 @@ async function closePopups(page) {
 async function scrapeNovus(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://novus.zakaz.ua/uk/promotions/', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
+    await page.goto('https://novus.zakaz.ua/uk/promotions/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.waitForTimeout(5000);
     await closePopups(page);
     await scroll(page);
+    await page.waitForTimeout(2000);
+
     const list = await page.evaluate(() => {
       const links = Array.from(document.querySelectorAll('a[href*="/products/"]'));
       return links.map(a => {
         const card = a.closest('div[class*="Tile"], div[class*="card"], li') || a.parentElement;
         const title = card?.querySelector('[class*="title"], h3, h4')?.innerText?.trim() || a.innerText?.trim() || '';
         const nums = Array.from(card?.querySelectorAll('*') || [])
-          .filter(el => el.children.length === 0 && /[\d]+[.,][\d]{2}/.test(el.innerText))
+          .filter(el => el.children.length === 0 && /[\d]+[.,][\d]{2}/.test(el.innerText) && !el.innerText.includes('по ') && !el.innerText.includes('з '))
           .map(el => parseFloat(el.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
-          .filter(n => n > 2 && n < 20000);
+          .filter(n => n > 5 && n < 20000);
         const unique = [...new Set(nums)];
-        const img = card?.querySelector('img');
-        const image = img?.getAttribute('data-src') || img?.src || '';
+        const imgs = Array.from(card?.querySelectorAll('img') || [])
+          .map(i => i.getAttribute('data-src') || i.src || '')
+          .filter(s => s && !s.startsWith('data:') && !s.includes('.svg'));
         return {
           title: title.split('\n')[0],
           n: unique.length >= 2 ? Math.min(...unique) : 0,
           o: unique.length >= 2 ? Math.max(...unique) : 0,
-          image,
+          image: imgs[0] || '',
           href: a.getAttribute('href') || ''
         };
       });
     });
+
     for (const p of list) {
       if (!p.title || p.title.length < 4 || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 90) {
+      if (p.n > 0 && d > 0 && d < 85) {
         seen.add(p.title);
         items.push({ store: 'Novus', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://novus.zakaz.ua' + p.href });
       }
@@ -71,11 +81,12 @@ async function scrapeNovus(ctx) {
 async function scrapeSilpo(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
+    await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.waitForTimeout(5000);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(1500);
+    await page.waitForTimeout(2000);
+
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('shop-silpo-common-product-card, .product-card')).map(c => {
       const title = c.querySelector('.product-card__title, h3')?.innerText?.trim() || '';
       const n = parseFloat((c.querySelector('.product-card-price__displayPrice')?.innerText || '').replace(/[^\d.,]/g, '').replace(',', '.')) || 0;
@@ -84,10 +95,11 @@ async function scrapeSilpo(ctx) {
       const href = c.querySelector('a')?.getAttribute('href') || '';
       return { title, n, o, image: imgs[0] || '', href };
     }));
+
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 90) {
+      if (p.n > 0 && d > 0 && d < 85) {
         seen.add(p.title);
         items.push({ store: 'Сільпо', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://silpo.ua' + p.href });
       }
@@ -99,11 +111,16 @@ async function scrapeSilpo(ctx) {
 async function scrapeATB(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
+    // Додаткове маскування від Cloudflare на серверах GitHub
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+    });
+    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'networkidle', timeout: 50000 });
+    await page.waitForTimeout(6000);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(1500);
+    await page.waitForTimeout(2000);
+
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
       const img = c.querySelector('.catalog-item__img img');
       const candidates = [img?.getAttribute('data-src'), img?.getAttribute('data-original'), img?.getAttribute('src')];
@@ -116,10 +133,11 @@ async function scrapeATB(ctx) {
         href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
       };
     }));
+
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 90) {
+      if (p.n > 0 && d > 0 && d < 85) {
         seen.add(p.title);
         items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: 'https://www.atbmarket.com' + p.href });
       }
@@ -131,22 +149,26 @@ async function scrapeATB(ctx) {
 async function scrapeFora(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4500);
+    await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.waitForTimeout(5000);
     await closePopups(page);
     await scroll(page);
+    await page.waitForTimeout(2000);
+
     const list = await page.evaluate(() => {
-      const cards = Array.from(document.querySelectorAll('a[href*="/product/"], .product-card'));
-      return cards.map(el => {
-        const c = el.closest('.product-card') || el.parentElement;
-        const title = c?.querySelector('[class*="title"], h3')?.innerText?.trim() || el.innerText?.trim() || '';
-        const nums = Array.from(c?.querySelectorAll('*') || [])
-          .filter(node => node.children.length === 0 && /[\d]+[.,][\d]{2}/.test(node.innerText))
+      const cards = Array.from(document.querySelectorAll('.product-card, [data-testid="product-card"]'));
+      return cards.map(c => {
+        const title = c.querySelector('.product-card__title, [class*="title"], h3')?.innerText?.trim() || '';
+        // Шукаємо ціни лише у блоках з класом price, ігноруючи дати акцій
+        const nums = Array.from(c.querySelectorAll('[class*="price"]'))
+          .filter(node => !node.innerText.includes('по ') && !node.innerText.includes('до '))
           .map(node => parseFloat(node.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
-          .filter(n => n > 2 && n < 20000);
+          .filter(n => !isNaN(n) && n > 5 && n < 20000);
         const unique = [...new Set(nums)];
-        const imgs = Array.from(c?.querySelectorAll('img') || []).map(i => i.getAttribute('data-src') || i.src || '').filter(s => s && !s.startsWith('data:') && !s.includes('.svg'));
-        const href = (el.tagName === 'A' ? el : c?.querySelector('a'))?.getAttribute('href') || '';
+        const imgs = Array.from(c.querySelectorAll('img'))
+          .map(i => i.getAttribute('data-src') || i.src || '')
+          .filter(s => s && !s.startsWith('data:') && !s.includes('.svg') && !s.includes('placeholder'));
+        const href = c.querySelector('a')?.getAttribute('href') || '';
         return {
           title: title.split('\n')[0],
           n: unique.length >= 2 ? Math.min(...unique) : 0,
@@ -156,10 +178,11 @@ async function scrapeFora(ctx) {
         };
       });
     });
+
     for (const p of list) {
       if (!p.title || p.title.length < 4 || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 90) {
+      if (p.n > 0 && d > 0 && d < 85) {
         seen.add(p.title);
         items.push({ store: 'Фора', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://fora.ua' + p.href });
       }
@@ -169,10 +192,13 @@ async function scrapeFora(ctx) {
 }
 
 async function main() {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    args: ['--disable-blink-features=AutomationControlled', '--no-sandbox']
+  });
   const ctx = await browser.newContext({
-    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-    viewport: { width: 1366, height: 768 },
+    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+    viewport: { width: 1440, height: 900 },
     locale: 'uk-UA'
   });
 
