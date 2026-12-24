@@ -6,18 +6,17 @@ const TG_BOT_TOKEN = (process.env.TG_BOT_TOKEN || '').trim();
 const TG_CHAT_ID = (process.env.TG_CHAT_ID || '').trim();
 const WATCHLIST = ['кава', 'масло', 'сир', 'лосось', 'філе', 'шоколад', 'ковбаса', 'молоко', 'чай', 'олія'];
 
-// Повільна плавна прокрутка, щоб встигли підвантажитися всі фотографії (lazy-load)
 async function scroll(page) {
   await page.evaluate(() => new Promise(r => {
     let h = 0;
     const t = setInterval(() => {
-      window.scrollBy(0, 400);
-      h += 400;
-      if (h >= 4800) {
+      window.scrollBy(0, 450);
+      h += 450;
+      if (h >= 5000) {
         clearInterval(t);
         r();
       }
-    }, 350);
+    }, 300);
   }));
 }
 
@@ -41,7 +40,7 @@ async function scrapeNovus(ctx) {
     await page.waitForTimeout(5000);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(2000);
+    await page.waitForTimeout(1500);
 
     const list = await page.evaluate(() => {
       const links = Array.from(document.querySelectorAll('a[href*="/products/"]'));
@@ -85,7 +84,7 @@ async function scrapeSilpo(ctx) {
     await page.waitForTimeout(5000);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(2000);
+    await page.waitForTimeout(1500);
 
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('shop-silpo-common-product-card, .product-card')).map(c => {
       const title = c.querySelector('.product-card__title, h3')?.innerText?.trim() || '';
@@ -111,15 +110,14 @@ async function scrapeSilpo(ctx) {
 async function scrapeATB(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    // Додаткове маскування від Cloudflare на серверах GitHub
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
     });
-    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'networkidle', timeout: 50000 });
-    await page.waitForTimeout(6000);
+    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 50000 });
+    await page.waitForTimeout(5500);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(2000);
+    await page.waitForTimeout(1500);
 
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
       const img = c.querySelector('.catalog-item__img img');
@@ -150,31 +148,30 @@ async function scrapeFora(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
     await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForTimeout(5000);
+    await page.waitForTimeout(5500);
     await closePopups(page);
     await scroll(page);
     await page.waitForTimeout(2000);
 
     const list = await page.evaluate(() => {
-      const cards = Array.from(document.querySelectorAll('.product-card, [data-testid="product-card"]'));
-      return cards.map(c => {
-        const title = c.querySelector('.product-card__title, [class*="title"], h3')?.innerText?.trim() || '';
-        // Шукаємо ціни лише у блоках з класом price, ігноруючи дати акцій
-        const nums = Array.from(c.querySelectorAll('[class*="price"]'))
-          .filter(node => !node.innerText.includes('по ') && !node.innerText.includes('до '))
+      const links = Array.from(document.querySelectorAll('a[href*="/product/"]'));
+      return links.map(a => {
+        const c = a.closest('div[class*="card"], div[class*="item"], article, li') || a.parentElement?.parentElement;
+        const title = c?.querySelector('[class*="title"], h3, h4')?.innerText?.trim() || a.innerText?.trim() || '';
+        const nums = Array.from(c?.querySelectorAll('*') || [])
+          .filter(node => node.children.length === 0 && /[\d]+[.,][\d]{2}/.test(node.innerText) && !node.innerText.includes('по ') && !node.innerText.includes('до ') && !node.innerText.includes('від '))
           .map(node => parseFloat(node.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
           .filter(n => !isNaN(n) && n > 5 && n < 20000);
         const unique = [...new Set(nums)];
-        const imgs = Array.from(c.querySelectorAll('img'))
+        const imgs = Array.from(c?.querySelectorAll('img') || [])
           .map(i => i.getAttribute('data-src') || i.src || '')
           .filter(s => s && !s.startsWith('data:') && !s.includes('.svg') && !s.includes('placeholder'));
-        const href = c.querySelector('a')?.getAttribute('href') || '';
         return {
           title: title.split('\n')[0],
           n: unique.length >= 2 ? Math.min(...unique) : 0,
           o: unique.length >= 2 ? Math.max(...unique) : 0,
           image: imgs[0] || '',
-          href
+          href: a.getAttribute('href') || ''
         };
       });
     });
