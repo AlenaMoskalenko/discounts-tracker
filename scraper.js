@@ -200,3 +200,18 @@ async function main() {
       ).join('\n\n');
 
       try {
+        await axios.post('telegram.org' + TG_BOT_TOKEN + '/sendMessage', {
+            chat_id: TG_CHAT_ID,
+            text: text,
+            parse_mode: 'HTML',
+            disable_web_page_preview: true
+     });
+            console.log('Успішно відправлено в Telegram!');
+            } catch (e) {
+            console.error('Помилка Telegram:', e.response?.data || e.message);
+            }
+            }
+            }
+            process.exit(0); // Гарантовано завершуємо процес, щоб не зависав
+            }
+            main();
