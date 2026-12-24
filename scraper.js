@@ -8,15 +8,10 @@ const WATCHLIST = ['кава', 'масло', 'сир', 'лосось', 'філе
 
 async function scroll(page) {
   await page.evaluate(() => new Promise(r => {
-    let h = 0;
-    const t = setInterval(() => {
-      window.scrollBy(0, 500);
-      h += 500;
-      if (h >= 4500) {
-        clearInterval(t);
-        r();
-      }
-    }, 300);
+    let h = 0, t = setInterval(() => {
+      window.scrollBy(0, 600);
+      if ((h += 600) >= 3600) { clearInterval(t); r(); }
+    }, 250);
   }));
 }
 
@@ -33,66 +28,14 @@ async function closePopups(page) {
   } catch (_) {}
 }
 
-// 1. NOVUS (перехоплюємо внутрішній JSON-запит мережі з акційними товарами прямо у браузері)
-async function scrapeNovus(ctx) {
-  const page = await ctx.newPage();
-  const items = [];
-  const seen = new Set();
-
-  try {
-    // Слухаємо відповіді API Zakaz.ua під час відкриття сторінки Novus
-    page.on('response', async (response) => {
-      try {
-        const url = response.url();
-        if (url.includes('stores-api.zakaz.ua') && url.includes('/products/') && response.status() === 200) {
-          const json = await response.json();
-          const results = json.results || [];
-          for (const item of results) {
-            if (item.discount && item.discount.old_price > item.price && !seen.has(item.title)) {
-              const newPrice = item.price / 100;
-              const oldPrice = item.discount.old_price / 100;
-              const discount = Math.round(((oldPrice - newPrice) / oldPrice) * 100);
-              if (discount > 0 && discount < 90) {
-                seen.add(item.title);
-                items.push({
-                  store: 'Novus',
-                  title: item.title,
-                  oldPrice,
-                  newPrice,
-                  discount,
-                  image: item.img?.s350x350 || item.img?.s200x200 || '',
-                  url: item.web_url || ('https://novus.zakaz.ua/uk/products/' + item.ean + '/')
-                });
-              }
-            }
-          }
-        }
-      } catch (_) {}
-    });
-
-    await page.goto('https://novus.zakaz.ua/uk/custom-categories/promotions/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForTimeout(5000);
-    await closePopups(page);
-    await scroll(page);
-    await page.waitForTimeout(2000);
-  } catch (e) {
-    console.error('Novus:', e.message);
-  } finally {
-    await page.close();
-  }
-  return items;
-}
-
-// 2. СІЛЬПО
 async function scrapeSilpo(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForTimeout(5000);
+    await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
     await page.waitForTimeout(1500);
-
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('shop-silpo-common-product-card, .product-card')).map(c => {
       const title = c.querySelector('.product-card__title, h3')?.innerText?.trim() || '';
       const n = parseFloat((c.querySelector('.product-card-price__displayPrice')?.innerText || '').replace(/[^\d.,]/g, '').replace(',', '.')) || 0;
@@ -101,11 +44,10 @@ async function scrapeSilpo(ctx) {
       const href = c.querySelector('a')?.getAttribute('href') || '';
       return { title, n, o, image: imgs[0] || '', href };
     }));
-
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 85) {
+      if (p.n > 0 && d > 0 && d < 90) {
         seen.add(p.title);
         items.push({ store: 'Сільпо', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://silpo.ua' + p.href });
       }
@@ -114,21 +56,14 @@ async function scrapeSilpo(ctx) {
   return items;
 }
 
-// 3. АТБ (зберігаємо фото локально у папку img_atb, щоб сайт не блокувався)
 async function scrapeATB(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
-  if (!fs.existsSync('img_atb')) fs.mkdirSync('img_atb');
-
   try {
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-    });
-    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 50000 });
-    await page.waitForTimeout(5500);
+    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
     await page.waitForTimeout(1500);
-
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
       const img = c.querySelector('.catalog-item__img img');
       const candidates = [img?.getAttribute('data-src'), img?.getAttribute('data-original'), img?.getAttribute('src')];
@@ -141,110 +76,52 @@ async function scrapeATB(ctx) {
         href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
       };
     }));
-
-    let idx = 0;
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-      if (p.n > 0 && d > 0 && d < 85) {
+      if (p.n > 0 && d > 0 && d < 90) {
         seen.add(p.title);
-        let localImg = p.image;
-        // Завантажуємо картинку прямо через сесію браузера АТБ у репозиторій
-        if (p.image && idx < 45) {
-          try {
-            const imgRes = await page.request.get(p.image);
-            if (imgRes.ok()) {
-              const buf = await imgRes.body();
-              const fileName = 'img_atb/atb_' + idx + '.jpg';
-              fs.writeFileSync(fileName, buf);
-              localImg = './' + fileName;
-              idx++;
-            }
-          } catch (_) {}
-        }
-        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: localImg, url: 'https://www.atbmarket.com' + p.href });
+        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: 'https://www.atbmarket.com' + p.href });
       }
     }
   } catch (e) { console.error('ATB:', e.message); } finally { await page.close(); }
   return items;
 }
 
-// 4. ФОРА (перехоплюємо внутрішній API Fozzy Group або парсимо картки)
 async function scrapeFora(ctx) {
-  const page = await ctx.newPage();
-  const items = [];
-  const seen = new Set();
-
+  const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    // Перехоплюємо відповіді каталогу Фори (вона працює на тому ж рушії Fozzy Group, що й Сільпо)
-    page.on('response', async (response) => {
-      try {
-        const url = response.url();
-        if ((url.includes('api') || url.includes('catalog')) && response.status() === 200) {
-          const contentType = response.headers()['content-type'] || '';
-          if (contentType.includes('application/json')) {
-            const json = await response.json();
-            const products = json.items || json.data?.items || json.products || [];
-            if (Array.isArray(products)) {
-              for (const item of products) {
-                const title = item.title || item.name;
-                const newPrice = parseFloat(item.price || item.prices?.price || 0);
-                const oldPrice = parseFloat(item.oldPrice || item.prices?.oldPrice || 0);
-                if (title && oldPrice > newPrice && newPrice > 0 && !seen.has(title)) {
-                  const discount = Math.round(((oldPrice - newPrice) / oldPrice) * 100);
-                  if (discount > 0 && discount < 85) {
-                    seen.add(title);
-                    const img = item.mainImage || item.image || (item.images && item.images[0]) || '';
-                    const image = img.startsWith('http') ? img : (img ? 'https://images.silpo.ua/v2/products/300x300/origin/' + img : '');
-                    items.push({
-                      store: 'Фора',
-                      title,
-                      oldPrice,
-                      newPrice,
-                      discount,
-                      image,
-                      url: item.slug ? 'https://fora.ua/product/' + item.slug : 'https://fora.ua/all-offers'
-                    });
-                  }
-                }
-              }
-            }
-          }
-        }
-      } catch (_) {}
-    });
-
-    await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForTimeout(5500);
+    await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.waitForTimeout(4500);
     await closePopups(page);
     await scroll(page);
-    await page.waitForTimeout(2000);
-
-    // Якщо через API зібралося мало, дозбираємо зі сторінки
-    if (items.length === 0) {
-      const domList = await page.evaluate(() => {
-        const cards = Array.from(document.querySelectorAll('a[href*="/product/"], [class*="product-card"]'));
-        return cards.map(el => {
-          const c = el.closest('[class*="product-card"]') || el.parentElement;
-          const title = c?.querySelector('[class*="title"], h3')?.innerText?.trim() || '';
-          const nums = Array.from(c?.querySelectorAll('*') || [])
-            .filter(node => node.children.length === 0 && /[\d]+[.,][\d]{2}/.test(node.innerText) && !node.innerText.includes('по ') && !node.innerText.includes('до '))
-            .map(node => parseFloat(node.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
-            .filter(n => !isNaN(n) && n > 5 && n < 20000);
-          const unique = [...new Set(nums)];
-          const imgs = Array.from(c?.querySelectorAll('img') || []).map(i => i.getAttribute('data-src') || i.src || '').filter(s => s && !s.startsWith('data:') && !s.includes('.svg'));
-          const href = (el.tagName === 'A' ? el : c?.querySelector('a'))?.getAttribute('href') || '';
-          return { title: title.split('\n')[0], n: unique.length >= 2 ? Math.min(...unique) : 0, o: unique.length >= 2 ? Math.max(...unique) : 0, image: imgs[0] || '', href };
-        });
+    const list = await page.evaluate(() => {
+      const cards = Array.from(document.querySelectorAll('a[href*="/product/"], .product-card'));
+      return cards.map(el => {
+        const c = el.closest('.product-card') || el.parentElement;
+        const title = c?.querySelector('[class*="title"], h3')?.innerText?.trim() || el.innerText?.trim() || '';
+        const nums = Array.from(c?.querySelectorAll('*') || [])
+          .filter(node => node.children.length === 0 && /[\d]+[.,][\d]{2}/.test(node.innerText))
+          .map(node => parseFloat(node.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
+          .filter(n => n > 2 && n < 20000);
+        const unique = [...new Set(nums)];
+        const imgs = Array.from(c?.querySelectorAll('img') || []).map(i => i.getAttribute('data-src') || i.src || '').filter(s => s && !s.startsWith('data:') && !s.includes('.svg'));
+        const href = (el.tagName === 'A' ? el : c?.querySelector('a'))?.getAttribute('href') || '';
+        return {
+          title: title.split('\n')[0],
+          n: unique.length >= 2 ? Math.min(...unique) : 0,
+          o: unique.length >= 2 ? Math.max(...unique) : 0,
+          image: imgs[0] || '',
+          href
+        };
       });
-
-      for (const p of domList) {
-        if (!p.title || p.title.length < 4 || seen.has(p.title)) continue;
-        const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
-        if (p.n > 0 && d > 0 && d < 85) {
-          seen.add(p.title);
-          items.push({ store: 'Фора', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://fora.ua' + p.href });
-        }
+    });
+    for (const p of list) {
+      if (!p.title || p.title.length < 4 || seen.has(p.title)) continue;
+      const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
+      if (p.n > 0 && d > 0 && d < 90) {
+        seen.add(p.title);
+        items.push({ store: 'Фора', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://fora.ua' + p.href });
       }
     }
   } catch (e) { console.error('Fora:', e.message); } finally { await page.close(); }
@@ -252,26 +129,22 @@ async function scrapeFora(ctx) {
 }
 
 async function main() {
-  const browser = await chromium.launch({
-    headless: true,
-    args: ['--disable-blink-features=AutomationControlled', '--no-sandbox']
-  });
+  const browser = await chromium.launch({ headless: true });
   const ctx = await browser.newContext({
-    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
-    viewport: { width: 1440, height: 900 },
+    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+    viewport: { width: 1366, height: 768 },
     locale: 'uk-UA'
   });
 
-  const [novus, silpo, atb, fora] = [
-    await scrapeNovus(ctx),
+  const [silpo, atb, fora] = [
     await scrapeSilpo(ctx),
     await scrapeATB(ctx),
     await scrapeFora(ctx)
   ];
   await browser.close();
 
-  const all = [...novus, ...silpo, ...atb, ...fora].sort((a, b) => b.discount - a.discount);
-  console.log('Зібрано:', { Novus: novus.length, Silpo: silpo.length, ATB: atb.length, Fora: fora.length });
+  const all = [...silpo, ...atb, ...fora].sort((a, b) => b.discount - a.discount);
+  console.log('Зібрано:', { Silpo: silpo.length, ATB: atb.length, Fora: fora.length });
   fs.writeFileSync('discounts.json', JSON.stringify({ updatedAt: new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' }), count: all.length, items: all }, null, 2));
 
   if (TG_BOT_TOKEN && TG_CHAT_ID) {
