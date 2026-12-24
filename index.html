@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Моніторинг знижок: АТБ, Сільпо, Фора, Novus</title>
+  <title>Моніторинг знижок: АТБ, Сільпо, Фора</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f3f4f6; color: #1f2937; }
@@ -28,7 +28,6 @@
     .store-АТБ { background: #1e40af; }
     .store-Сільпо { background: #f97316; }
     .store-Фора { background: #dc2626; }
-    .store-Novus { background: #16a34a; }
     .badge-discount { background: #fee2e2; color: #b91c1c; font-size: 12px; font-weight: 800; padding: 3px 7px; border-radius: 6px; }
     .img-box { height: 140px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; overflow: hidden; }
     .img-box img { max-height: 100%; max-width: 100%; object-fit: contain; }
@@ -53,7 +52,6 @@
           <button data-store="АТБ" class="filter-btn">АТБ</button>
           <button data-store="Сільпо" class="filter-btn">Сільпо</button>
           <button data-store="Фора" class="filter-btn">Фора</button>
-          <button data-store="Novus" class="filter-btn">Novus</button>
         </div>
       </div>
       <div class="controls">
@@ -75,12 +73,6 @@
   <script>
     let allItems = [];
     let currentStore = 'ALL';
-
-    function formatImg(url) {
-      if (!url) return 'https://placehold.co/200x200?text=Фото';
-      if (url.startsWith('./')) return url;
-      return 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=300';
-    }
 
     async function loadData() {
       try {
@@ -126,7 +118,7 @@
               <span class="badge-discount">-${item.discount}%</span>
             </div>
             <div class="img-box">
-              <img src="${formatImg(item.image)}" onerror="this.onerror=null;this.src='https://placehold.co/200x200?text=Фото';" alt="${item.title}" loading="lazy">
+              <img src="${item.image || 'https://placehold.co/200x200?text=Фото'}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://placehold.co/200x200?text=Фото';" alt="${item.title}" loading="lazy">
             </div>
             <div class="title">${item.title}</div>
           </div>
