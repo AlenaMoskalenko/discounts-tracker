@@ -120,7 +120,7 @@
               <span class="badge-discount">-${item.discount}%</span>
             </div>
            <div class="img-box">
-              <img src="${item.image || 'https://placehold.co'}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://placehold.co';" alt="${item.title}" loading="lazy">
+              <img src="${item.image ? 'https://wsrv.nl' + encodeURIComponent(item.image) + '&w=300' : 'https://placehold.co'}" onerror="this.onerror=null;this.src='https://placehold.co';" alt="${item.title}" loading="lazy">
             </div>
             <div class="title">${item.title}</div>
           </div>
