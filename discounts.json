@@ -1,178 +1,7 @@
 {
-  "updatedAt": "24.12.2026, 11:35:56",
-  "count": 93,
+  "updatedAt": "24.12.2026, 11:43:39",
+  "count": 64,
   "items": [
-    {
-      "store": "Фора",
-      "title": "Перець червоний, кг",
-      "oldPrice": 219,
-      "newPrice": 24.12,
-      "discount": 89,
-      "image": "",
-      "url": "https://fora.ua/product/perets-chervonyi-32887"
-    },
-    {
-      "store": "Фора",
-      "title": "Шоколад Kit Kat Salted сaramel молочний з вафлею та начинкою, 99г",
-      "oldPrice": 108.9,
-      "newPrice": 17.12,
-      "discount": 84,
-      "image": "https://content.fora.ua/sku/ecommerce/99/480x480wwm/993866_480x480wwm_9448e339-9ad8-552f-9953-e058c69bcda7.png",
-      "url": "https://fora.ua/product/shokolad-kit-kat-salted-saramel-molochnyi-z-vafleiu-ta-nachynkoiu-993866"
-    },
-    {
-      "store": "Фора",
-      "title": "Ананаси Favore шматочки в сиропі, 565г",
-      "oldPrice": 96.9,
-      "newPrice": 17.12,
-      "discount": 82,
-      "image": "",
-      "url": "https://fora.ua/product/ananasy-favore-shmatochky-v-syropi-960344"
-    },
-    {
-      "store": "Фора",
-      "title": "Куряче стегно охолоджене, кг",
-      "oldPrice": 129,
-      "newPrice": 24.12,
-      "discount": 81,
-      "image": "",
-      "url": "https://fora.ua/product/kuriache-stegno-okholodzhene-18169"
-    },
-    {
-      "store": "Фора",
-      "title": "Бургер Чикаго Фора, 250г",
-      "oldPrice": 118.9,
-      "newPrice": 24.12,
-      "discount": 80,
-      "image": "",
-      "url": "https://fora.ua/product/burger-chykago-fora-1025425"
-    },
-    {
-      "store": "Фора",
-      "title": "Мандарин Клементин, кг",
-      "oldPrice": 99.9,
-      "newPrice": 24.12,
-      "discount": 76,
-      "image": "",
-      "url": "https://fora.ua/product/mandaryn-klementyn-305597"
-    },
-    {
-      "store": "Фора",
-      "title": "Яйце «Ясенсвіт» «Справжні велетні» С0, 10шт",
-      "oldPrice": 85.5,
-      "newPrice": 21.12,
-      "discount": 75,
-      "image": "https://content.fora.ua/sku/ecommerce/18/480x480wwm/181642_480x480wwm_532f2414-1269-2a28-1b82-59180cbfc879.png",
-      "url": "https://fora.ua/product/yaitse-yasensvit-spravzhni-veletni-s0-181642"
-    },
-    {
-      "store": "Фора",
-      "title": "Молоко пастеризоване «Ферма» 2,5%, 840г",
-      "oldPrice": 69.5,
-      "newPrice": 17.12,
-      "discount": 75,
-      "image": "https://content.fora.ua/sku/ecommerce/83/480x480wwm/837449_480x480wwm_1dab597e-b4db-41e8-f0b8-a7ef66a3e786.png",
-      "url": "https://fora.ua/product/moloko-pasteryzovane-ferma-2-5-837449"
-    },
-    {
-      "store": "Фора",
-      "title": "Молоко пастеризоване Молочні вершини 2,5% пл, 900г",
-      "oldPrice": 54.9,
-      "newPrice": 14.12,
-      "discount": 74,
-      "image": "",
-      "url": "https://fora.ua/product/moloko-pasteryzovane-molochni-vershyny-2-5-pl-1025636"
-    },
-    {
-      "store": "Фора",
-      "title": "Мандарин Нова, кг",
-      "oldPrice": 89.9,
-      "newPrice": 24.12,
-      "discount": 73,
-      "image": "",
-      "url": "https://fora.ua/product/mandaryn-nova-153304"
-    },
-    {
-      "store": "Фора",
-      "title": "Тунець WellFish салатний у власному соку, 160г",
-      "oldPrice": 85.9,
-      "newPrice": 23.12,
-      "discount": 73,
-      "image": "",
-      "url": "https://fora.ua/product/tunets-wellfish-salatnyi-u-vlasnomu-soku-1019094"
-    },
-    {
-      "store": "Фора",
-      "title": "Пиво Corona Extra світле, 0,33л",
-      "oldPrice": 86.9,
-      "newPrice": 24.12,
-      "discount": 72,
-      "image": "",
-      "url": "https://fora.ua/product/pyvo-corona-extra-svitle-839544"
-    },
-    {
-      "store": "Фора",
-      "title": "Майонез «Щедро» «Провансаль» 67%, 300г",
-      "oldPrice": 75.59,
-      "newPrice": 24.12,
-      "discount": 68,
-      "image": "https://content.fora.ua/sku/ecommerce/85/480x480wwm/856246_480x480wwm_6557f8b8-3410-4d94-d931-587e7eeef9f7.png",
-      "url": "https://fora.ua/product/maionez-shchedro-provansal-67-856246"
-    },
-    {
-      "store": "Фора",
-      "title": "Яйця курячі Зірковий вибір С1, 10шт",
-      "oldPrice": 63.9,
-      "newPrice": 21.12,
-      "discount": 67,
-      "image": "",
-      "url": "https://fora.ua/product/yaitsia-kuriachi-zirkovyi-vybir-s1-949693"
-    },
-    {
-      "store": "Фора",
-      "title": "Авокадо Хасс, шт",
-      "oldPrice": 69.9,
-      "newPrice": 24.12,
-      "discount": 65,
-      "image": "",
-      "url": "https://fora.ua/product/avokado-khass-495862"
-    },
-    {
-      "store": "Фора",
-      "title": "Нагетси курячі, 100г",
-      "oldPrice": 36.5,
-      "newPrice": 14.12,
-      "discount": 61,
-      "image": "",
-      "url": "https://fora.ua/product/nagetsy-kuriachi-921407"
-    },
-    {
-      "store": "Фора",
-      "title": "Чіабата з сиром, 155г",
-      "oldPrice": 36.9,
-      "newPrice": 15.12,
-      "discount": 59,
-      "image": "",
-      "url": "https://fora.ua/product/chiabata-z-syrom-423721"
-    },
-    {
-      "store": "Фора",
-      "title": "Молоко «Галичина» «Українське» 2,5%, 870г",
-      "oldPrice": 69.9,
-      "newPrice": 30.11,
-      "discount": 57,
-      "image": "",
-      "url": "https://fora.ua/product/moloko-galychyna-ukrainske-2-5-682859"
-    },
-    {
-      "store": "Фора",
-      "title": "Напій слабоалкогольний «Оболонь» «Джин тонік», 0,33л",
-      "oldPrice": 41,
-      "newPrice": 18.12,
-      "discount": 56,
-      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/33754_480x480wwm_c2e9661a-55f6-51bf-db01-31340de8460a.png",
-      "url": "https://fora.ua/product/napii-slaboalkogolnyi-obolon-dzhyn-tonik-33754"
-    },
     {
       "store": "Сільпо",
       "title": "Шоколад молочний Milka зі смаком чизкейка, полуничною начинкою та печивом",
@@ -219,33 +48,6 @@
       "url": "https://silpo.ua/product/tomat-azura-cheri-slyvka-943334"
     },
     {
-      "store": "Фора",
-      "title": "Вода мінеральна «Карпатська Джерельна» сильногазована, 2л",
-      "oldPrice": 31.5,
-      "newPrice": 17.12,
-      "discount": 46,
-      "image": "",
-      "url": "https://fora.ua/product/voda-mineralna-karpatska-dzherelna-sylnogazovana-67802"
-    },
-    {
-      "store": "Фора",
-      "title": "Вода мінеральна «Карпатська Джерельна» негазована, 2л",
-      "oldPrice": 31.5,
-      "newPrice": 17.12,
-      "discount": 46,
-      "image": "https://content.fora.ua/sku/ecommerce/36/480x480wwm/369071_480x480wwm_ccd61007-d932-1139-1702-d09abc65c49d.png",
-      "url": "https://fora.ua/product/voda-mineralna-karpatska-dzherelna-negazovana-369071"
-    },
-    {
-      "store": "Фора",
-      "title": "Майонез Olkom «Провансаль» 67%, 200г",
-      "oldPrice": 42.59,
-      "newPrice": 23.12,
-      "discount": 46,
-      "image": "",
-      "url": "https://fora.ua/product/maionez-olkom-provansal-67-63646"
-    },
-    {
       "store": "Сільпо",
       "title": "Сир Шостка Авторський напівтвердий 30%",
       "oldPrice": 59.9,
@@ -253,15 +55,6 @@
       "discount": 45,
       "image": "https://images.silpo.ua/v2/products/300x300/origin/16124fdb-5a23-4ebc-bc14-f2b978322de2.png",
       "url": "https://silpo.ua/product/syr-shostka-avtorskyi-napivtverdyi-30-1038002"
-    },
-    {
-      "store": "Фора",
-      "title": "Вода мінеральна «Моршинська» негазована, 1,5л",
-      "oldPrice": 30.9,
-      "newPrice": 17.12,
-      "discount": 45,
-      "image": "",
-      "url": "https://fora.ua/product/voda-mineralna-morshynska-negazovana-16649"
     },
     {
       "store": "Сільпо",
@@ -379,15 +172,6 @@
       "discount": 40,
       "image": "",
       "url": "https://www.atbmarket.com/product/viski-1-l-bells-original-40-ob-stbut"
-    },
-    {
-      "store": "Фора",
-      "title": "Яблуко Ред Чіф, кг",
-      "oldPrice": 39.9,
-      "newPrice": 24.12,
-      "discount": 40,
-      "image": "https://content.fora.ua/sku/ecommerce/59/480x480wwm/593870_480x480wwm_1af58d1d-4167-f885-6b16-b271127125d8.png",
-      "url": "https://fora.ua/product/yabluko-red-chif-593870"
     },
     {
       "store": "Сільпо",
@@ -633,15 +417,6 @@
       "url": "https://www.atbmarket.com/product/viski-05-l-ballantines-finest-40-ob-skbut"
     },
     {
-      "store": "Фора",
-      "title": "Булочки Київхліб Малятко 1 ґ 6 шт., 300г",
-      "oldPrice": 28.9,
-      "newPrice": 21.12,
-      "discount": 27,
-      "image": "",
-      "url": "https://fora.ua/product/bulochky-kyivkhlib-maliatko-1-g-6-sht-1018778"
-    },
-    {
       "store": "Сільпо",
       "title": "Ікра лососева Norven Форелі зерниста",
       "oldPrice": 939,
@@ -732,15 +507,6 @@
       "url": "https://www.atbmarket.com/product/voda-05-l-borzomi-mineralna-silnogazovana"
     },
     {
-      "store": "Фора",
-      "title": "Корм для котів Felix Fantastic з фореллю та зеленою квасолею, 85г",
-      "oldPrice": 21.6,
-      "newPrice": 17.12,
-      "discount": 21,
-      "image": "",
-      "url": "https://fora.ua/product/korm-dlia-kotiv-felix-fantastic-z-forelliu-ta-zelenoiu-kvasoleiu-878791"
-    },
-    {
       "store": "Сільпо",
       "title": "Авокадо Хасс стиглий",
       "oldPrice": 49.99,
@@ -811,33 +577,6 @@
       "discount": 10,
       "image": "https://images.silpo.ua/v2/products/300x300/origin/72a7c508-d4e2-4ce6-8dcf-930953f94b85.png",
       "url": "https://silpo.ua/product/ananas-premium-658973"
-    },
-    {
-      "store": "Фора",
-      "title": "Яблуко Гала, кг",
-      "oldPrice": 24.9,
-      "newPrice": 24.12,
-      "discount": 3,
-      "image": "",
-      "url": "https://fora.ua/product/yabluko-gala-142571"
-    },
-    {
-      "store": "Фора",
-      "title": "Батон Київхліб Пшеничний половинка нарізаний, 250г",
-      "oldPrice": 21.7,
-      "newPrice": 21.12,
-      "discount": 3,
-      "image": "",
-      "url": "https://fora.ua/product/baton-kyivkhlib-pshenychnyi-polovynka-narizanyi-959754"
-    },
-    {
-      "store": "Фора",
-      "title": "Картопля рожева, кг",
-      "oldPrice": 24.9,
-      "newPrice": 24.12,
-      "discount": 3,
-      "image": "https://content.fora.ua/sku/ecommerce/34/480x480wwm/342750_480x480wwm_2454f2fc-b3ab-9ddd-8918-a4ae6b4d1e4a.png",
-      "url": "https://fora.ua/product/kartoplia-rozheva-342750"
     }
   ]
 }
