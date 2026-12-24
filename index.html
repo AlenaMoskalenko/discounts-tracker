@@ -76,6 +76,11 @@
     let allItems = [];
     let currentStore = 'ALL';
 
+    function proxyImg(url) {
+      if (!url) return 'https://placehold.co/200x200?text=Фото';
+      return 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=300';
+    }
+
     async function loadData() {
       try {
         const res = await fetch('./discounts.json?t=' + Date.now());
@@ -119,8 +124,8 @@
               <span class="badge-store store-${item.store}">${item.store}</span>
               <span class="badge-discount">-${item.discount}%</span>
             </div>
-           <div class="img-box">
-              <img src="${item.image ? 'https://wsrv.nl' + encodeURIComponent(item.image) + '&w=300' : 'https://placehold.co'}" onerror="this.onerror=null;this.src='https://placehold.co';" alt="${item.title}" loading="lazy">
+            <div class="img-box">
+              <img src="${proxyImg(item.image)}" onerror="this.onerror=null;this.src='https://placehold.co/200x200?text=Фото';" alt="${item.title}" loading="lazy">
             </div>
             <div class="title">${item.title}</div>
           </div>
