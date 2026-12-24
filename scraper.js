@@ -98,24 +98,19 @@ async function scrapeSilpo(ctx) {
   return items;
 }
 
-async function scrapeATB(ctx) {
-  const page = await ctx.newPage(), items = [], seen = new Set();
-  try {
-    await page.goto('https://atbmarket.com', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
-    await closePopups(page);
-    await scroll(page);
     const list = await page.evaluate(() => Array.from(document.querySelectorAll('.catalog-item')).map(c => {
       const img = c.querySelector('.catalog-item__img img');
-      const rawImg = img?.getAttribute('data-src') || img?.getAttribute('src') || '';
+      const candidates = [img?.getAttribute('data-src'), img?.getAttribute('data-original'), img?.getAttribute('src')];
+      const rawImg = candidates.find(s => s && !s.startsWith('data:') && !s.includes('blank') && !s.includes('lazy')) || '';
       return {
         title: c.querySelector('.catalog-item__title a')?.innerText?.trim() || '',
         n: parseFloat(c.querySelector('.product-price__top')?.getAttribute('value') || '0'),
         o: parseFloat(c.querySelector('.product-price__bottom')?.getAttribute('value') || '0'),
-        image: rawImg && !rawImg.startsWith('data:') ? new URL(rawImg, location.origin).href : '',
+        image: rawImg ? new URL(rawImg, location.origin).href : '',
         href: c.querySelector('.catalog-item__title a')?.getAttribute('href') || ''
       };
     }));
+
     for (const p of list) {
       if (!p.title || seen.has(p.title)) continue;
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
