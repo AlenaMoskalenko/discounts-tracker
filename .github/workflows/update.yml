@@ -11,6 +11,7 @@ permissions:
 jobs:
   scrape-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Завантаження коду
@@ -32,10 +33,16 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: node scraper.js
 
-      - name: Збереження оновленого discounts.json
+      - name: Збереження оновленого discounts.json та фото
         run: |
+          cp discounts.json /tmp/discounts.json
+          mkdir -p /tmp/img_atb && cp -r img_atb/* /tmp/img_atb/ 2>/dev/null || true
+          git reset --hard
+          git pull origin main
+          cp /tmp/discounts.json discounts.json
+          mkdir -p img_atb && cp -r /tmp/img_atb/* img_atb/ 2>/dev/null || true
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
-          git add discounts.json
+          git add discounts.json img_atb
           git commit -m "Оновлення знижок" || exit 0
-          git push --force
+          git push origin main
