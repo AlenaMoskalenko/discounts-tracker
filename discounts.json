@@ -1,204 +1,186 @@
 {
-  "updatedAt": "24.12.2026, 11:23:07",
-  "count": 185,
+  "updatedAt": "24.12.2026, 11:35:56",
+  "count": 93,
   "items": [
     {
       "store": "Фора",
-      "title": "Сосиски «М'ясна Гільдія» «Молочні» в/ґ, 285г",
-      "oldPrice": 118.9,
-      "newPrice": 14.12,
-      "discount": 88,
-      "image": "https://content.fora.ua/sku/ecommerce/75/480x480wwm/758272_480x480wwm_3757ed55-9eab-579b-ca24-e69759f386bb.png",
-      "url": "https://fora.ua/product/sosysky-m-iasna-gildiia-molochni-v-g-758272"
-    },
-    {
-      "store": "Фора",
-      "title": "Нагетси курячі «Легко!» заморожені, 300г",
-      "oldPrice": 198.9,
+      "title": "Перець червоний, кг",
+      "oldPrice": 219,
       "newPrice": 24.12,
-      "discount": 88,
-      "image": "https://content.fora.ua/sku/ecommerce/80/480x480wwm/800249_480x480wwm_fee76fb1-0402-d18b-7935-98d40590f0fa.png",
-      "url": "https://fora.ua/product/nagetsy-kuriachi-legko-zamorozheni-800249"
+      "discount": 89,
+      "image": "",
+      "url": "https://fora.ua/product/perets-chervonyi-32887"
     },
     {
       "store": "Фора",
-      "title": "Буженина М'ясна Гільдія Майстерна запечена в/с, нарізка, 100г",
-      "oldPrice": 97.9,
-      "newPrice": 14.12,
-      "discount": 86,
-      "image": "https://content.fora.ua/sku/ecommerce/97/480x480wwm/977240_480x480wwm_5e894e7c-633b-31a3-52a0-d29ec0c2b9bb.png",
-      "url": "https://fora.ua/product/buzhenyna-m-iasna-gildiia-maisterna-zapechena-v-s-narizka-977240"
-    },
-    {
-      "store": "Фора",
-      "title": "Мильниця чорна, шт",
-      "oldPrice": 49.9,
-      "newPrice": 8.12,
+      "title": "Шоколад Kit Kat Salted сaramel молочний з вафлею та начинкою, 99г",
+      "oldPrice": 108.9,
+      "newPrice": 17.12,
       "discount": 84,
-      "image": "https://content.fora.ua/sku/ecommerce/81/480x480wwm/814058_480x480wwm_b4781d30-83bc-78bb-f591-afd8be75f7c9.png",
-      "url": "https://fora.ua/product/mylnytsia-chorna-814058"
+      "image": "https://content.fora.ua/sku/ecommerce/99/480x480wwm/993866_480x480wwm_9448e339-9ad8-552f-9953-e058c69bcda7.png",
+      "url": "https://fora.ua/product/shokolad-kit-kat-salted-saramel-molochnyi-z-vafleiu-ta-nachynkoiu-993866"
     },
     {
       "store": "Фора",
-      "title": "Сосиски «М'ясна Гільдія» з сиром Mozzarella в/ґ, 285г",
-      "oldPrice": 127.9,
-      "newPrice": 21.12,
-      "discount": 83,
-      "image": "https://content.fora.ua/sku/ecommerce/72/480x480wwm/724298_480x480wwm_1381aaa9-b225-3bda-b978-ba130bc79967.png",
-      "url": "https://fora.ua/product/sosysky-m-iasna-gildiia-z-syrom-mozzarella-v-g-724298"
+      "title": "Ананаси Favore шматочки в сиропі, 565г",
+      "oldPrice": 96.9,
+      "newPrice": 17.12,
+      "discount": 82,
+      "image": "",
+      "url": "https://fora.ua/product/ananasy-favore-shmatochky-v-syropi-960344"
     },
     {
       "store": "Фора",
-      "title": "Нагетси курячі «Легко!» з сиром заморожені, 300г",
-      "oldPrice": 138.9,
+      "title": "Куряче стегно охолоджене, кг",
+      "oldPrice": 129,
       "newPrice": 24.12,
-      "discount": 83,
-      "image": "https://content.fora.ua/sku/ecommerce/80/480x480wwm/800248_480x480wwm_c74165f7-d7e7-6ba1-e222-e0b444b323ec.png",
-      "url": "https://fora.ua/product/nagetsy-kuriachi-legko-z-syrom-zamorozheni-800248"
+      "discount": 81,
+      "image": "",
+      "url": "https://fora.ua/product/kuriache-stegno-okholodzhene-18169"
     },
     {
       "store": "Фора",
-      "title": "Салат Yapiko Чука Вакаме з маринован водоростей, 300г",
-      "oldPrice": 124.9,
+      "title": "Бургер Чикаго Фора, 250г",
+      "oldPrice": 118.9,
+      "newPrice": 24.12,
+      "discount": 80,
+      "image": "",
+      "url": "https://fora.ua/product/burger-chykago-fora-1025425"
+    },
+    {
+      "store": "Фора",
+      "title": "Мандарин Клементин, кг",
+      "oldPrice": 99.9,
+      "newPrice": 24.12,
+      "discount": 76,
+      "image": "",
+      "url": "https://fora.ua/product/mandaryn-klementyn-305597"
+    },
+    {
+      "store": "Фора",
+      "title": "Яйце «Ясенсвіт» «Справжні велетні» С0, 10шт",
+      "oldPrice": 85.5,
       "newPrice": 21.12,
-      "discount": 83,
-      "image": "https://content.fora.ua/sku/ecommerce/58/480x480wwm/587003_480x480wwm_28585beb-29f7-3373-a20a-221138428a98.png",
-      "url": "https://fora.ua/product/salat-yapiko-chuka-vakame-z-marynovan-vodorostei-587003"
+      "discount": 75,
+      "image": "https://content.fora.ua/sku/ecommerce/18/480x480wwm/181642_480x480wwm_532f2414-1269-2a28-1b82-59180cbfc879.png",
+      "url": "https://fora.ua/product/yaitse-yasensvit-spravzhni-veletni-s0-181642"
     },
     {
       "store": "Фора",
-      "title": "Сметана Зірковий вибір 21% п/е, 350г",
-      "oldPrice": 53.9,
-      "newPrice": 14.12,
-      "discount": 74,
-      "image": "https://content.fora.ua/sku/ecommerce/95/480x480wwm/953385_480x480wwm_2392b1b3-9377-28e5-3f42-74e2a21c4940.png",
-      "url": "https://fora.ua/product/smetana-zirkovyi-vybir-21-p-e-953385"
+      "title": "Молоко пастеризоване «Ферма» 2,5%, 840г",
+      "oldPrice": 69.5,
+      "newPrice": 17.12,
+      "discount": 75,
+      "image": "https://content.fora.ua/sku/ecommerce/83/480x480wwm/837449_480x480wwm_1dab597e-b4db-41e8-f0b8-a7ef66a3e786.png",
+      "url": "https://fora.ua/product/moloko-pasteryzovane-ferma-2-5-837449"
     },
     {
       "store": "Фора",
-      "title": "Молоко ультрапастеризоване Молочні вершини 2,5%, 900г",
+      "title": "Молоко пастеризоване Молочні вершини 2,5% пл, 900г",
       "oldPrice": 54.9,
       "newPrice": 14.12,
       "discount": 74,
-      "image": "https://content.fora.ua/sku/ecommerce/96/480x480wwm/968005_480x480wwm_eba5e143-6c32-271f-112b-d67b0d61795c.png",
-      "url": "https://fora.ua/product/moloko-ultrapasteryzovane-molochni-vershyny-2-5-968005"
-    },
-    {
-      "store": "Фора",
-      "title": "Сидр Зірковий вибір яблучний, 1л",
-      "oldPrice": 52.9,
-      "newPrice": 18.12,
-      "discount": 66,
-      "image": "https://content.fora.ua/sku/ecommerce/94/480x480wwm/945583_480x480wwm_24e4095d-c1f6-042d-2061-248b20fa1d8e.png",
-      "url": "https://fora.ua/product/sydr-zirkovyi-vybir-iabluchnyi-945583"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Набір для дитячої творчості новорічний в асортименті",
-      "oldPrice": 119,
-      "newPrice": 41.99,
-      "discount": 65,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/32e72b41-5692-41df-a274-a79697f2acf2.png",
-      "url": "https://silpo.ua/product/nabir-dlia-dytiachoi-tvorchosti-novorichnyi-v-asortymenti-675593"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Заварник для чаю та кави Eat&Drink 1100 мл",
-      "oldPrice": 449,
-      "newPrice": 179,
-      "discount": 60,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/274b1acb-d05d-4b04-8b6e-400772c2b6b6.png",
-      "url": "https://silpo.ua/product/zavarnyk-dlia-chaiu-ta-kavy-eat-drink-1100-ml-954272"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Прикраса ялинкова Різдвяний вінок 1006034",
-      "oldPrice": 119,
-      "newPrice": 48.99,
-      "discount": 59,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3f096733-6ec0-486c-b35f-c1af4981ba2f.png",
-      "url": "https://silpo.ua/product/prykrasa-ialynkova-rizdvianyi-vinok-1006034-1006034"
-    },
-    {
-      "store": "Фора",
-      "title": "Набір олівців кольорових 6 шт., шт",
-      "oldPrice": 19.9,
-      "newPrice": 8.12,
-      "discount": 59,
-      "image": "https://content.fora.ua/sku/ecommerce/73/480x480wwm/736902_480x480wwm_62af1441-cfb7-ba44-4011-e8df12c2a139.png",
-      "url": "https://fora.ua/product/nabir-olivtsiv-kolorovykh-6-sht-736902"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Набір Home&Care чашка 280 мл +блюдце 1005344",
-      "oldPrice": 399,
-      "newPrice": 169,
-      "discount": 58,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b8a9d5fa-2a62-4fad-95ce-313982b4203a.png",
-      "url": "https://silpo.ua/product/nabir-home-care-chashka-280-ml-bliudtse-1005344-1005344"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Набір куль новорічних Mislt, 8 см 6 шт.",
-      "oldPrice": 449,
-      "newPrice": 219,
-      "discount": 51,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/9e2b4dcb-d697-454d-b41b-3b064b42a605.png",
-      "url": "https://silpo.ua/product/nabir-kul-novorichnykh-mislt-8-sm-6-sht-915155"
-    },
-    {
-      "store": "АТБ",
-      "title": "Ігpашка Сквiш з новоpiчним дизайном, в асортименті",
-      "oldPrice": 66.9,
-      "newPrice": 32.9,
-      "discount": 51,
       "image": "",
-      "url": "https://atbmarket.com/product/igraska-skvis-z-novoricnim-dizajnom-art-bzsq2302-2-3-7"
+      "url": "https://fora.ua/product/moloko-pasteryzovane-molochni-vershyny-2-5-pl-1025636"
+    },
+    {
+      "store": "Фора",
+      "title": "Мандарин Нова, кг",
+      "oldPrice": 89.9,
+      "newPrice": 24.12,
+      "discount": 73,
+      "image": "",
+      "url": "https://fora.ua/product/mandaryn-nova-153304"
+    },
+    {
+      "store": "Фора",
+      "title": "Тунець WellFish салатний у власному соку, 160г",
+      "oldPrice": 85.9,
+      "newPrice": 23.12,
+      "discount": 73,
+      "image": "",
+      "url": "https://fora.ua/product/tunets-wellfish-salatnyi-u-vlasnomu-soku-1019094"
+    },
+    {
+      "store": "Фора",
+      "title": "Пиво Corona Extra світле, 0,33л",
+      "oldPrice": 86.9,
+      "newPrice": 24.12,
+      "discount": 72,
+      "image": "",
+      "url": "https://fora.ua/product/pyvo-corona-extra-svitle-839544"
+    },
+    {
+      "store": "Фора",
+      "title": "Майонез «Щедро» «Провансаль» 67%, 300г",
+      "oldPrice": 75.59,
+      "newPrice": 24.12,
+      "discount": 68,
+      "image": "https://content.fora.ua/sku/ecommerce/85/480x480wwm/856246_480x480wwm_6557f8b8-3410-4d94-d931-587e7eeef9f7.png",
+      "url": "https://fora.ua/product/maionez-shchedro-provansal-67-856246"
+    },
+    {
+      "store": "Фора",
+      "title": "Яйця курячі Зірковий вибір С1, 10шт",
+      "oldPrice": 63.9,
+      "newPrice": 21.12,
+      "discount": 67,
+      "image": "",
+      "url": "https://fora.ua/product/yaitsia-kuriachi-zirkovyi-vybir-s1-949693"
+    },
+    {
+      "store": "Фора",
+      "title": "Авокадо Хасс, шт",
+      "oldPrice": 69.9,
+      "newPrice": 24.12,
+      "discount": 65,
+      "image": "",
+      "url": "https://fora.ua/product/avokado-khass-495862"
+    },
+    {
+      "store": "Фора",
+      "title": "Нагетси курячі, 100г",
+      "oldPrice": 36.5,
+      "newPrice": 14.12,
+      "discount": 61,
+      "image": "",
+      "url": "https://fora.ua/product/nagetsy-kuriachi-921407"
+    },
+    {
+      "store": "Фора",
+      "title": "Чіабата з сиром, 155г",
+      "oldPrice": 36.9,
+      "newPrice": 15.12,
+      "discount": 59,
+      "image": "",
+      "url": "https://fora.ua/product/chiabata-z-syrom-423721"
+    },
+    {
+      "store": "Фора",
+      "title": "Молоко «Галичина» «Українське» 2,5%, 870г",
+      "oldPrice": 69.9,
+      "newPrice": 30.11,
+      "discount": 57,
+      "image": "",
+      "url": "https://fora.ua/product/moloko-galychyna-ukrainske-2-5-682859"
+    },
+    {
+      "store": "Фора",
+      "title": "Напій слабоалкогольний «Оболонь» «Джин тонік», 0,33л",
+      "oldPrice": 41,
+      "newPrice": 18.12,
+      "discount": 56,
+      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/33754_480x480wwm_c2e9661a-55f6-51bf-db01-31340de8460a.png",
+      "url": "https://fora.ua/product/napii-slaboalkogolnyi-obolon-dzhyn-tonik-33754"
     },
     {
       "store": "Сільпо",
-      "title": "Прикраса новорічна Mislt Янголятко метализована",
-      "oldPrice": 119,
-      "newPrice": 59.99,
-      "discount": 50,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b2e26463-0722-4701-9923-3307c2c3eed5.png",
-      "url": "https://silpo.ua/product/prykrasa-novorichna-mislt-yangoliatko-metalyzovana-730853"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Прикраса новорічна Mislt Карета 3D",
-      "oldPrice": 169,
-      "newPrice": 84.99,
-      "discount": 50,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/256dcb09-02f8-4621-ab77-ac8b458c9952.png",
-      "url": "https://silpo.ua/product/prykrasa-novorichna-mislt-kareta-3d-1000319"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Миска Eat&Drink з візерунком 15,5 см 1005893",
-      "oldPrice": 179,
-      "newPrice": 89.99,
-      "discount": 50,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/92febfa4-7f40-465b-836b-4fae609ced13.png",
-      "url": "https://silpo.ua/product/myska-eat-drink-z-vizerunkom-15-5-sm-1005893-1005893"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Прикраса декоративна Гном з ніжками 80-125 см 833884",
-      "oldPrice": 999,
-      "newPrice": 499,
-      "discount": 50,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3e5b8701-5537-4ec0-93ae-202a320e3caf.png",
-      "url": "https://silpo.ua/product/prykrasa-dekoratyvna-gnom-z-nizhkamy-80-125-sm-833884-833884"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сковорода Eat&Drink індукційна чорна 24 см",
-      "oldPrice": 699,
-      "newPrice": 349,
-      "discount": 50,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/89f8d051-ee63-4e5f-8504-8cd3fbcc2de8.png",
-      "url": "https://silpo.ua/product/skovoroda-eat-drink-induktsiina-chorna-24-sm-1005453"
+      "title": "Шоколад молочний Milka зі смаком чизкейка, полуничною начинкою та печивом",
+      "oldPrice": 289,
+      "newPrice": 149,
+      "discount": 48,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/abc7323f-deda-4093-9cf2-85ea4a3fceba.png",
+      "url": "https://silpo.ua/product/shokolad-molochnyi-milka-zi-smakom-chyzkeika-polunychnoiu-nachynkoiu-ta-pechyvom-801767"
     },
     {
       "store": "Сільпо",
@@ -211,12 +193,66 @@
     },
     {
       "store": "Сільпо",
-      "title": "Тістечко Чотири зустрічі",
-      "oldPrice": 49.9,
-      "newPrice": 26.9,
+      "title": "Шоколад Milka крем-печиво",
+      "oldPrice": 279,
+      "newPrice": 149,
+      "discount": 47,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/002ecfb6-4f39-46a0-8c48-773c59f4aefa.png",
+      "url": "https://silpo.ua/product/shokolad-milka-krem-pechyvo-444846"
+    },
+    {
+      "store": "АТБ",
+      "title": "Напій 0,5л Captain Morgan Original Spiced Gold алкогольний на основі рому 35%",
+      "oldPrice": 523.9,
+      "newPrice": 279.9,
+      "discount": 47,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/napij-05l-captain-morgan-original-spiced-gold-alkogolnij-na-osnovi-romu-35"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Томат Azura Чері сливка",
+      "oldPrice": 149,
+      "newPrice": 79.99,
       "discount": 46,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/93047d64-a0d9-4917-9cbb-dca3c7aa98b0.png",
-      "url": "https://silpo.ua/product/tistechko-chotyry-zustrichi-871172"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/6bf41b31-4d05-4d0c-8ef3-f1131f99b334.png",
+      "url": "https://silpo.ua/product/tomat-azura-cheri-slyvka-943334"
+    },
+    {
+      "store": "Фора",
+      "title": "Вода мінеральна «Карпатська Джерельна» сильногазована, 2л",
+      "oldPrice": 31.5,
+      "newPrice": 17.12,
+      "discount": 46,
+      "image": "",
+      "url": "https://fora.ua/product/voda-mineralna-karpatska-dzherelna-sylnogazovana-67802"
+    },
+    {
+      "store": "Фора",
+      "title": "Вода мінеральна «Карпатська Джерельна» негазована, 2л",
+      "oldPrice": 31.5,
+      "newPrice": 17.12,
+      "discount": 46,
+      "image": "https://content.fora.ua/sku/ecommerce/36/480x480wwm/369071_480x480wwm_ccd61007-d932-1139-1702-d09abc65c49d.png",
+      "url": "https://fora.ua/product/voda-mineralna-karpatska-dzherelna-negazovana-369071"
+    },
+    {
+      "store": "Фора",
+      "title": "Майонез Olkom «Провансаль» 67%, 200г",
+      "oldPrice": 42.59,
+      "newPrice": 23.12,
+      "discount": 46,
+      "image": "",
+      "url": "https://fora.ua/product/maionez-olkom-provansal-67-63646"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Сир Шостка Авторський напівтвердий 30%",
+      "oldPrice": 59.9,
+      "newPrice": 32.9,
+      "discount": 45,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/16124fdb-5a23-4ebc-bc14-f2b978322de2.png",
+      "url": "https://silpo.ua/product/syr-shostka-avtorskyi-napivtverdyi-30-1038002"
     },
     {
       "store": "Фора",
@@ -224,26 +260,8 @@
       "oldPrice": 30.9,
       "newPrice": 17.12,
       "discount": 45,
-      "image": "https://content.fora.ua/sku/ecommerce/1/480x480wwm/16649_480x480wwm_98b401f5-d44d-6835-932d-d7be14e1f41e.png",
+      "image": "",
       "url": "https://fora.ua/product/voda-mineralna-morshynska-negazovana-16649"
-    },
-    {
-      "store": "Фора",
-      "title": "Вода мінеральна «Моршинська» сильногазована, 1,5л",
-      "oldPrice": 31.3,
-      "newPrice": 17.12,
-      "discount": 45,
-      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/36629_480x480wwm_9f28dea3-52a4-4526-91f0-ae6997564684.png",
-      "url": "https://fora.ua/product/voda-mineralna-morshynska-sylnogazovana-36629"
-    },
-    {
-      "store": "Фора",
-      "title": "Вода мінеральна «Моршинська» слабогазована, 1,5л",
-      "oldPrice": 31.3,
-      "newPrice": 17.12,
-      "discount": 45,
-      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/39465_480x480wwm_2548ce51-fadc-97f1-b2db-592d1d684993.png",
-      "url": "https://fora.ua/product/voda-mineralna-morshynska-slabogazovana-39465"
     },
     {
       "store": "Сільпо",
@@ -255,31 +273,49 @@
       "url": "https://silpo.ua/product/krem-syr-philadelphia-oryginalnyi-61-389385"
     },
     {
+      "store": "Сільпо",
+      "title": "Вино ігристе WineTruck Prosecco Extra Dry",
+      "oldPrice": 499,
+      "newPrice": 279,
+      "discount": 44,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/220dc26c-3449-4573-86a8-118047e4f05f.png",
+      "url": "https://silpo.ua/product/vyno-igryste-winetruck-prosecco-extra-dry-983941"
+    },
+    {
       "store": "АТБ",
       "title": "Пиво 1,96 л Holsten Pilsener світлe ПЕТ",
       "oldPrice": 114.9,
       "newPrice": 64.5,
       "discount": 44,
       "image": "",
-      "url": "https://atbmarket.com/product/pivo-196-l-holsten-pilsener-svitle-pet"
+      "url": "https://www.atbmarket.com/product/pivo-196-l-holsten-pilsener-svitle-pet"
     },
     {
       "store": "Сільпо",
-      "title": "Сир Ghidetti Містер Мікс тертий 32% з коров'ячого молока",
-      "oldPrice": 99,
-      "newPrice": 56.9,
+      "title": "Хамон Ventula Серано нарізка",
+      "oldPrice": 699,
+      "newPrice": 399,
       "discount": 43,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e2aaf194-9e99-46c6-835d-62f42b9887ab.png",
-      "url": "https://silpo.ua/product/syr-ghidetti-mister-miks-tertyi-32-z-korov-iachogo-moloka-963080"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/b90f2d28-4810-4b17-8772-61c409576ef3.png",
+      "url": "https://silpo.ua/product/khamon-ventula-serano-narizka-1045044"
     },
     {
-      "store": "АТБ",
-      "title": "Прикраса новорічна з LED-підсвічуванням, арт. BZXT25190",
-      "oldPrice": 69.9,
-      "newPrice": 39.9,
+      "store": "Сільпо",
+      "title": "Сир Paturages Comtois Брі 60% з коров'ячого молока",
+      "oldPrice": 529,
+      "newPrice": 299,
       "discount": 43,
-      "image": "",
-      "url": "https://atbmarket.com/product/prikrasa-novoricna-z-led-pidsvicuvannam-art-bzxt25190"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/92daf862-e912-4e96-ba6c-259a0c0e4cfb.png",
+      "url": "https://silpo.ua/product/syr-paturages-comtois-bri-60-z-korov-iachogo-moloka-972575"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Сир Deli Q Daily Гауда 48% слайси",
+      "oldPrice": 399,
+      "newPrice": 229,
+      "discount": 43,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/817c63fd-bf82-42e6-8ab3-0d9f243e919f.png",
+      "url": "https://silpo.ua/product/syr-deli-q-daily-gauda-48-slaisy-1012573"
     },
     {
       "store": "Сільпо",
@@ -301,48 +337,12 @@
     },
     {
       "store": "Сільпо",
-      "title": "Форель, стейк охолоджений",
-      "oldPrice": 120.89,
-      "newPrice": 70.12,
-      "discount": 42,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/7184dc52-6912-4bcf-ac8f-9a45b7673755.png",
-      "url": "https://silpo.ua/product/forel-steik-okholodzhenyi-725795"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Салат Олів'є з куркою",
-      "oldPrice": 31.9,
-      "newPrice": 18.9,
+      "title": "Напій на основі рому Oakheart Original 35%",
+      "oldPrice": 849,
+      "newPrice": 499,
       "discount": 41,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/069345f9-0067-49f1-b061-78ba8a4468b4.jpg",
-      "url": "https://silpo.ua/product/salat-oliv-ie-z-kurkoiu-522340"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Салат Олів'є сімейна упаковка",
-      "oldPrice": 159.99,
-      "newPrice": 94.99,
-      "discount": 41,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e95dc58b-92f3-4069-860e-d9209dc352bf.png",
-      "url": "https://silpo.ua/product/salat-oliv-ie-simeina-upakovka-1023303"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Don Simon White dry біле сухе",
-      "oldPrice": 259,
-      "newPrice": 154,
-      "discount": 41,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/fdc66d61-7ff7-484c-b481-09a3785583c1.png",
-      "url": "https://silpo.ua/product/vyno-don-simon-white-dry-bile-sukhe-655174"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Чай зелений Pickwick з лемонграсом та цедрою лимона",
-      "oldPrice": 92.4,
-      "newPrice": 54.9,
-      "discount": 41,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/4e6afad7-00ad-44ed-b628-550a4619b67c.png",
-      "url": "https://silpo.ua/product/chai-zelenyi-pickwick-z-lemongrasom-ta-tsedroiu-lymona-938253"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/fb127f8e-2a80-49b3-9400-706b7f7db78e.png",
+      "url": "https://silpo.ua/product/napii-na-osnovi-romu-oakheart-original-35-532439"
     },
     {
       "store": "АТБ",
@@ -351,52 +351,43 @@
       "newPrice": 50.5,
       "discount": 41,
       "image": "",
-      "url": "https://atbmarket.com/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46"
-    },
-    {
-      "store": "АТБ",
-      "title": "Каpнавальна шапка \"Звipята\", в асортименті",
-      "oldPrice": 169,
-      "newPrice": 99.9,
-      "discount": 41,
-      "image": "",
-      "url": "https://atbmarket.com/product/karnavalna-sapka-zvirata-art-mlgs-210300"
+      "url": "https://www.atbmarket.com/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46"
     },
     {
       "store": "Сільпо",
-      "title": "Миска Eat&Drink жаростійке скло 2,1 л",
-      "oldPrice": 299,
-      "newPrice": 179,
+      "title": "Батончик Kit Kat Chunky",
+      "oldPrice": 199,
+      "newPrice": 119,
       "discount": 40,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/931c1dc3-b36b-4120-90ab-890f4cd04fc1.png",
-      "url": "https://silpo.ua/product/myska-eat-drink-zharostiike-sklo-2-1-l-945402"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/9bd62a24-7771-4bfb-8826-6b7fa6820f3f.png",
+      "url": "https://silpo.ua/product/batonchyk-kit-kat-chunky-1064142"
     },
     {
       "store": "Сільпо",
-      "title": "Фісташки смажені солоні",
-      "oldPrice": 999,
-      "newPrice": 599,
+      "title": "Засіб для миття посуду Sarmix Active",
+      "oldPrice": 116,
+      "newPrice": 69.99,
       "discount": 40,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/54d057ca-35c5-4a94-a44e-6cb1679e119a.png",
-      "url": "https://silpo.ua/product/fistashky-smazheni-soloni-476747"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/873ed48a-ae27-4f04-bb60-b4ef200554f9.png",
+      "url": "https://silpo.ua/product/zasib-dlia-myttia-posudu-sarmix-active-994528"
     },
     {
       "store": "АТБ",
-      "title": "Напій 2 л День у День Тархун ПЕТ",
-      "oldPrice": 57.9,
-      "newPrice": 34.5,
+      "title": "Віскі 1 л Bell's Original 40% об ст/бут",
+      "oldPrice": 740,
+      "newPrice": 442,
       "discount": 40,
       "image": "",
-      "url": "https://atbmarket.com/product/napij-2-l-den-u-den-tarhun-pet"
+      "url": "https://www.atbmarket.com/product/viski-1-l-bells-original-40-ob-stbut"
     },
     {
-      "store": "АТБ",
-      "title": "Набір кульок новорічних 3 см, 24 шт, арт.YMXM260106-1",
-      "oldPrice": 99.9,
-      "newPrice": 59.9,
+      "store": "Фора",
+      "title": "Яблуко Ред Чіф, кг",
+      "oldPrice": 39.9,
+      "newPrice": 24.12,
       "discount": 40,
-      "image": "",
-      "url": "https://atbmarket.com/product/nabir-kulok-novoricnih-3-sm-24-st-artymxm260106-1"
+      "image": "https://content.fora.ua/sku/ecommerce/59/480x480wwm/593870_480x480wwm_1af58d1d-4167-f885-6b16-b271127125d8.png",
+      "url": "https://fora.ua/product/yabluko-red-chif-593870"
     },
     {
       "store": "Сільпо",
@@ -409,75 +400,21 @@
     },
     {
       "store": "Сільпо",
-      "title": "Десерт Bonjour зі смаком чорниці та маскарпоне",
-      "oldPrice": 122,
-      "newPrice": 73.99,
+      "title": "Ікра Ніжин з кабачків",
+      "oldPrice": 89.49,
+      "newPrice": 54.99,
       "discount": 39,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/cfcdc185-9ad4-4057-843c-d2dc93839487.png",
-      "url": "https://silpo.ua/product/desert-bonjour-zi-smakom-chornytsi-ta-maskarpone-812728"
-    },
-    {
-      "store": "АТБ",
-      "title": "Чай (76 ф/п х 2г) Ahmad Tea Класичний чopний",
-      "oldPrice": 172,
-      "newPrice": 105.5,
-      "discount": 39,
-      "image": "",
-      "url": "https://atbmarket.com/product/caj-76-fp-h-2g-ahmad-tea-klasicnij-copnij"
-    },
-    {
-      "store": "АТБ",
-      "title": "Вермут 1 л FRATELLI Moscato Bianco лікерний білий 12,5% об ск/бут",
-      "oldPrice": 216.3,
-      "newPrice": 134.9,
-      "discount": 38,
-      "image": "",
-      "url": "https://atbmarket.com/product/vermut-1-l-fratelli-moscato-bianco-likernij-bilij-125-ob-skbut"
-    },
-    {
-      "store": "АТБ",
-      "title": "Набір наліпок 2 аркуші 235*150мм, арт.per",
-      "oldPrice": 39.9,
-      "newPrice": 24.9,
-      "discount": 38,
-      "image": "",
-      "url": "https://atbmarket.com/product/nabir-nalipok-2-arkusi-235150mm-artper"
-    },
-    {
-      "store": "АТБ",
-      "title": "Сережки карнавальні новорічні 2 пари, арт. BZXT25242-43",
-      "oldPrice": 79.9,
-      "newPrice": 49.9,
-      "discount": 38,
-      "image": "",
-      "url": "https://atbmarket.com/product/serezki-karnavalni-novoricni-2-pari-art-bzxt25242-43"
-    },
-    {
-      "store": "АТБ",
-      "title": "Диcпeнcep для миючого заcобу з губкою",
-      "oldPrice": 79.9,
-      "newPrice": 49.9,
-      "discount": 38,
-      "image": "",
-      "url": "https://atbmarket.com/product/dicpencep-dla-miucogo-zacobu-z-gubkou"
-    },
-    {
-      "store": "АТБ",
-      "title": "Інвертор Livoltek гібридний 10 кВт 1 шт.,арт. HP3-10KD1",
-      "oldPrice": 79999,
-      "newPrice": 49999,
-      "discount": 38,
-      "image": "",
-      "url": "https://atbmarket.com/product/invertor-livoltek-gibridnij-10-kvt-1-start-hp3-10kd1"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/3b885875-1024-4c56-84c2-307ff75f8c31.png",
+      "url": "https://silpo.ua/product/ikra-nizhyn-z-kabachkiv-974596"
     },
     {
       "store": "Сільпо",
-      "title": "Оселедець Norsk Delikatesse норвезький молодий слабосолений",
-      "oldPrice": 34.9,
-      "newPrice": 21.9,
-      "discount": 37,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/7f15ef44-e065-4b74-a7c6-249d8c7cfae0.png",
-      "url": "https://silpo.ua/product/oseledets-norsk-delikatesse-norvezkyi-molodyi-slabosolenyi-549775"
+      "title": "Віскі William Lawson's 40%",
+      "oldPrice": 769,
+      "newPrice": 479,
+      "discount": 38,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/45d4312e-3112-4ce3-ab08-21a7a243ce1c.png",
+      "url": "https://silpo.ua/product/viski-william-lawson-s-40-558920"
     },
     {
       "store": "АТБ",
@@ -486,25 +423,16 @@
       "newPrice": 47.9,
       "discount": 37,
       "image": "",
-      "url": "https://atbmarket.com/product/pivo-112-l-lvivske-make-pet"
+      "url": "https://www.atbmarket.com/product/pivo-112-l-lvivske-make-pet"
     },
     {
       "store": "Сільпо",
-      "title": "Вино Monasterio de las Vinas Garnacha/Tempranillo",
-      "oldPrice": 449,
-      "newPrice": 289,
+      "title": "Вино ігристе Martini Asti 7,5%",
+      "oldPrice": 619,
+      "newPrice": 399,
       "discount": 36,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/64dc4d63-8453-4f22-aeeb-ec71ed6f4f46.png",
-      "url": "https://silpo.ua/product/vyno-monasterio-de-las-vinas-garnacha-tempranillo-734218"
-    },
-    {
-      "store": "АТБ",
-      "title": "Шапка дитяча, двошарова з ріжками, арт. ZDKAT-260126",
-      "oldPrice": 109,
-      "newPrice": 69.9,
-      "discount": 36,
-      "image": "",
-      "url": "https://atbmarket.com/product/sapka-ditaca-dvosarova-z-rizkami-art-zdkat-260126"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/68456723-cd1d-41f7-a9d6-621b7a198125.png",
+      "url": "https://silpo.ua/product/vyno-igryste-martini-asti-7-5-14013"
     },
     {
       "store": "Сільпо",
@@ -517,57 +445,12 @@
     },
     {
       "store": "Сільпо",
-      "title": "Картопля Aviko Оригінальна фрі швидкозаморожена",
-      "oldPrice": 199,
-      "newPrice": 129,
+      "title": "Майонез Торчин Європейський 72% д/п",
+      "oldPrice": 108.49,
+      "newPrice": 69.99,
       "discount": 35,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/cd51e39d-2165-4aac-9dd2-e863f33cf6cd.png",
-      "url": "https://silpo.ua/product/kartoplia-aviko-oryginalna-fri-shvydkozamorozhena-997561"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Набір дошок кухонних Home&Care чорні 31х20 см+25х15 см",
-      "oldPrice": 399,
-      "newPrice": 259,
-      "discount": 35,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b889ab02-1547-43ed-ab08-d825ef55aaca.png",
-      "url": "https://silpo.ua/product/nabir-doshok-kukhonnykh-home-care-chorni-31kh20-sm-25kh15-sm-1005418"
-    },
-    {
-      "store": "АТБ",
-      "title": "Чай 52,5г (6 видів * 5 ф/п) LOVARE набір Winter Bouquet асорті в конвертах к/уп",
-      "oldPrice": 187.8,
-      "newPrice": 121.7,
-      "discount": 35,
-      "image": "",
-      "url": "https://atbmarket.com/product/caj-525g-6-vidiv-5-fp-lovare-nabir-bouquet-asorti-v-konvertah-kup"
-    },
-    {
-      "store": "АТБ",
-      "title": "Вафельні кульки 120 г LUMARKI з кокосово-кремовою начинкою к/уп",
-      "oldPrice": 99.9,
-      "newPrice": 64.9,
-      "discount": 35,
-      "image": "",
-      "url": "https://atbmarket.com/product/vafelni-kulki-120-g-lumarki-z-kokosovo-kremovou-nacinkou-kup"
-    },
-    {
-      "store": "АТБ",
-      "title": "Вино 0,75л ігристе Asti Salute біле солодке 10-13,5%",
-      "oldPrice": 249.9,
-      "newPrice": 163.5,
-      "discount": 35,
-      "image": "",
-      "url": "https://atbmarket.com/product/vino-075l-igriste-asti-salute-bile-solodke-10-135"
-    },
-    {
-      "store": "АТБ",
-      "title": "Пивo 1,12 л Львівськe Різдвянe тeмнe пaстepизoвaнe ПЕТ",
-      "oldPrice": 78.9,
-      "newPrice": 50.9,
-      "discount": 35,
-      "image": "",
-      "url": "https://atbmarket.com/product/pivo-112-l-lvivske-rizdvane-temne-pastepizovane-pet"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/9aa7becb-de1e-4ce2-b706-a819fcaa1a73.png",
+      "url": "https://silpo.ua/product/maionez-torchyn-yevropeiskyi-72-d-p-1027498"
     },
     {
       "store": "АТБ",
@@ -576,700 +459,304 @@
       "newPrice": 33.5,
       "discount": 35,
       "image": "",
-      "url": "https://atbmarket.com/product/pivo-05-l-carlsberg-svitle-zb"
+      "url": "https://www.atbmarket.com/product/pivo-05-l-carlsberg-svitle-zb"
     },
     {
       "store": "АТБ",
-      "title": "Іграшка-брелок дитяча м'яка Символ року, арт. BZ25Y0918-18",
-      "oldPrice": 199,
-      "newPrice": 129,
+      "title": "Пивo 1,12 л Львівськe Різдвянe тeмнe пaстepизoвaнe ПЕТ",
+      "oldPrice": 78.9,
+      "newPrice": 50.9,
       "discount": 35,
       "image": "",
-      "url": "https://atbmarket.com/product/igraska-brelok-ditaca-maka-simvol-roku-art-bz25y0918-18"
+      "url": "https://www.atbmarket.com/product/pivo-112-l-lvivske-rizdvane-temne-pastepizovane-pet"
     },
     {
       "store": "АТБ",
-      "title": "Магнiт м'який, дeкоpативний Символ pоку з паєтками",
-      "oldPrice": 199,
-      "newPrice": 129,
+      "title": "Віскі 0,7 л Jameson 40% об ск/бут",
+      "oldPrice": 999.9,
+      "newPrice": 649,
       "discount": 35,
       "image": "",
-      "url": "https://atbmarket.com/product/magnit-makij-dekorativnij-simvol-roku-z-paetkami-art-br25030301"
+      "url": "https://www.atbmarket.com/product/viski-07-l-jameson-40-ob-skbut"
+    },
+    {
+      "store": "АТБ",
+      "title": "Вино 0,75 л Marengo Москато ігристе біле напівсолодке 10-13,5% об ск/бут",
+      "oldPrice": 277.7,
+      "newPrice": 179.9,
+      "discount": 35,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/vino-075-l-marengo-moskato-igriste-bile-napivsolodke-10-135-ob-skbut"
     },
     {
       "store": "Сільпо",
-      "title": "Набір мисок Home&Care кольорових з кришками 14/16/18 см 3 шт.",
-      "oldPrice": 499,
-      "newPrice": 329,
+      "title": "Кукурудза Сільпо цукрова консервована вакуумована",
+      "oldPrice": 64.99,
+      "newPrice": 42.99,
       "discount": 34,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/30359dc2-b858-4528-a762-4372fb595142.png",
-      "url": "https://silpo.ua/product/nabir-mysok-home-care-kolorovykh-z-kryshkamy-14-16-18-sm-3-sht-1005759"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/7e84d6dd-18aa-4328-832f-99141dc36c39.png",
+      "url": "https://silpo.ua/product/kukurudza-silpo-tsukrova-konservovana-vakuumovana-1044146"
     },
     {
       "store": "Сільпо",
-      "title": "Мед Beehive акацієвий",
-      "oldPrice": 324,
-      "newPrice": 214,
+      "title": "Томат La Parcela Черрі Angello",
+      "oldPrice": 149,
+      "newPrice": 99,
       "discount": 34,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/c695d329-ecc1-4d55-871b-ad7504c242d7.png",
-      "url": "https://silpo.ua/product/med-beehive-akatsiievyi-748430"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/a34e3cbb-ee6c-4498-afb4-e6f2adadcad8.png",
+      "url": "https://silpo.ua/product/tomat-la-parcela-cherri-angello-949033"
+    },
+    {
+      "store": "АТБ",
+      "title": "Прокладки 8 шт Kotex Ultra Normal",
+      "oldPrice": 57.9,
+      "newPrice": 38.5,
+      "discount": 34,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/prokladki-8-st-kotex-ultra-normal"
+    },
+    {
+      "store": "АТБ",
+      "title": "Прокладки 7 шт Kotex Ultra Super",
+      "oldPrice": 61.9,
+      "newPrice": 40.9,
+      "discount": 34,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/prokladki-7-st-kotex-ultra-super"
+    },
+    {
+      "store": "АТБ",
+      "title": "Прокладки 6 шт Kotex Ultra Night",
+      "oldPrice": 61.9,
+      "newPrice": 40.9,
+      "discount": 34,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/prokladki-6-st-kotex-ultra-night"
     },
     {
       "store": "Сільпо",
-      "title": "Віскі William Lawson's 40%",
-      "oldPrice": 769,
-      "newPrice": 519,
+      "title": "Нектар Jaffa апельсиновий",
+      "oldPrice": 120,
+      "newPrice": 79.99,
       "discount": 33,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/45d4312e-3112-4ce3-ab08-21a7a243ce1c.png",
-      "url": "https://silpo.ua/product/viski-william-lawson-s-40-558920"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/e87bd807-9649-4da1-9bee-0c87b451772b.png",
+      "url": "https://silpo.ua/product/nektar-jaffa-apelsynovyi-760337"
     },
     {
       "store": "Сільпо",
-      "title": "Калач Різдвяна калита",
-      "oldPrice": 59.99,
-      "newPrice": 39.99,
-      "discount": 33,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/9f1a9e0a-3389-4305-b60c-ece4cf3a0d12.png",
-      "url": "https://silpo.ua/product/kalach-rizdviana-kalyta-1026517"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Vitamin C + Zinc + D",
-      "oldPrice": 299,
-      "newPrice": 199,
-      "discount": 33,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1942fe42-11c8-4c6a-958f-0d6d56b7513e.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-vitamin-c-zinc-d-949518"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Friends Адвент календар 2025 42668",
-      "oldPrice": 1499,
-      "newPrice": 1014,
-      "discount": 32,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/cc830b69-ea2b-4c48-a249-9fc5b486c703.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-friends-advent-kalendar-2025-42668-992291"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Marques de Leon червоне напівсухе",
-      "oldPrice": 219,
-      "newPrice": 149,
-      "discount": 32,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/57253758-446f-457b-ac78-7019054d42f3.png",
-      "url": "https://silpo.ua/product/vyno-marques-de-leon-chervone-napivsukhe-850876"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Montmeyrac Rouge Sec",
-      "oldPrice": 289,
-      "newPrice": 199,
+      "title": "Ром Bacardi Carta Negra 40%",
+      "oldPrice": 829,
+      "newPrice": 569,
       "discount": 31,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/593a02ae-8b3b-4557-a505-51932a0f2c76.png",
-      "url": "https://silpo.ua/product/vyno-montmeyrac-rouge-sec-637669"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/faa3b7b3-abb8-4eb1-98dc-6140a9d4550f.png",
+      "url": "https://silpo.ua/product/rom-bacardi-carta-negra-40-8429"
     },
     {
       "store": "Сільпо",
-      "title": "Вареники «Три ведмеді» з вишнею",
-      "oldPrice": 159,
-      "newPrice": 112,
-      "discount": 30,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/fab61ebc-f14b-4a43-955c-69d3612637ee.png",
-      "url": "https://silpo.ua/product/varenyky-try-vedmedi-z-vyshneiu-880900"
+      "title": "Форель охолоджена, шматок",
+      "oldPrice": 93.9,
+      "newPrice": 64.9,
+      "discount": 31,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/8318c0da-2412-4314-84a7-d63db1ad9723.png",
+      "url": "https://silpo.ua/product/forel-okholodzhena-shmatok-890590"
+    },
+    {
+      "store": "АТБ",
+      "title": "Лікер Jagermeister 0,5 л 35%",
+      "oldPrice": 560,
+      "newPrice": 389,
+      "discount": 31,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/liker-jagermeister-05l-35"
     },
     {
       "store": "Сільпо",
-      "title": "Адвент-календар Haribo з цукерками желейно-жувальними",
-      "oldPrice": 999,
-      "newPrice": 699,
-      "discount": 30,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/9fa3815a-ad0f-470e-b83e-35c5998012c0.png",
-      "url": "https://silpo.ua/product/advent-kalendar-haribo-z-tsukerkamy-zheleino-zhuvalnymy-1009314"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Заварник Eat&Drink 1000 мл 1011508",
+      "title": "Сьомга Master Fish філе шматок слабосолона в/у",
       "oldPrice": 499,
       "newPrice": 349,
       "discount": 30,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2447298f-447f-4ccf-aa36-be71f0f5ee19.png",
-      "url": "https://silpo.ua/product/zavarnyk-eat-drink-1000ml-1011508-1011508"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/acc09a5d-3d17-456a-8189-a8222dd8cc02.png",
+      "url": "https://silpo.ua/product/somga-master-fish-file-shmatok-slabosolona-v-u-1070510"
     },
     {
       "store": "Сільпо",
-      "title": "Вино Don Simon біле напівсолодке",
-      "oldPrice": 219,
-      "newPrice": 154,
+      "title": "Молоко «Селянське» питне ультрапастеризоване 2,5%",
+      "oldPrice": 62.49,
+      "newPrice": 43.99,
       "discount": 30,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e91e350f-7b5b-4bfb-af15-961b2867114c.png",
-      "url": "https://silpo.ua/product/vyno-don-simon-bile-napivsolodke-924861"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/5f77614d-d5bb-4465-a1ea-9e86d33a3e24.png",
+      "url": "https://silpo.ua/product/moloko-selianske-pytne-ultrapasteryzovane-2-5-28734"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Лікер Valhalla Herbal Shot",
+      "oldPrice": 999,
+      "newPrice": 699,
+      "discount": 30,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/672ff61e-e6e7-4d3e-8bae-6232d0436092.png",
+      "url": "https://silpo.ua/product/liker-valhalla-herbal-shot-959208"
     },
     {
       "store": "АТБ",
-      "title": "Чай (25 ф/п х 2 г) Edems чорний з прянощами ароматизований WINTER DREAMS/WINTER CHERRY, к/уп",
-      "oldPrice": 55.9,
-      "newPrice": 38.9,
+      "title": "Горілка 0,5л Finlandia 40%",
+      "oldPrice": 342.5,
+      "newPrice": 239,
       "discount": 30,
       "image": "",
-      "url": "https://atbmarket.com/product/caj-25-fp-h-2-g-edems-cornij-z-pranosami-aromatizovanij-winter-dreamswinter-cherry-kup"
+      "url": "https://www.atbmarket.com/product/gorilka-05l-finlandia-40"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Лікер Jack Daniel's Tennessee Blackberry",
+      "oldPrice": 1399,
+      "newPrice": 999,
+      "discount": 29,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/9ca375ad-ca2e-4772-bf48-3ab8c5178617.png",
+      "url": "https://silpo.ua/product/liker-jack-daniel-s-tennessee-blackberry-1024698"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Лічі",
+      "oldPrice": 49.9,
+      "newPrice": 35.9,
+      "discount": 28,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/f9eaf0a5-23ed-4ac6-aef1-ea90638ff511.png",
+      "url": "https://silpo.ua/product/lichi-179876"
     },
     {
       "store": "АТБ",
-      "title": "Кетчуп 250 г Своя лінія Чилі д/пак",
-      "oldPrice": 32.9,
-      "newPrice": 22.9,
-      "discount": 30,
+      "title": "Віскі 0,5 л Ballantine's Finest 40% об ск/бут",
+      "oldPrice": 618.3,
+      "newPrice": 449,
+      "discount": 27,
       "image": "",
-      "url": "https://atbmarket.com/product/ketcup-250-g-svoa-linia-cili-dpak"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сковорідка Eat&Drink 24 см сіра 988483",
-      "oldPrice": 699,
-      "newPrice": 499,
-      "discount": 29,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/8390a309-9afd-43ec-9395-2553766dc5e0.png",
-      "url": "https://silpo.ua/product/skovoridka-eat-drink-24-sm-sira-988483-988483"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Магній + В-комплекс",
-      "oldPrice": 719,
-      "newPrice": 509,
-      "discount": 29,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/19cec7db-644c-48b7-9ccd-6072a449b09b.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-magnii-v-kompleks-949525"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NORDWAY Daily OMEGA-3 1000 мг",
-      "oldPrice": 1199,
-      "newPrice": 849,
-      "discount": 29,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/150e47f6-ea1a-404f-aca7-be7eb3b3cd8c.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-nordway-daily-omega-3-1000-mg-996126"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сіль Потойбіччя Сільпо «Сіль на рану» кухонна екстра",
-      "oldPrice": 41.49,
-      "newPrice": 29.99,
-      "discount": 28,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/73b4bf13-17a4-43ba-ac3a-e969071b87e8.png",
-      "url": "https://silpo.ua/product/sil-potoibichchia-silpo-kukhonna-ekstra-1044434"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Ганчірки Home&Care для прибирання 32х32 см",
-      "oldPrice": 91.99,
-      "newPrice": 65.99,
-      "discount": 28,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/ef21cf80-ab26-4126-ba4c-2134f4a16c39.png",
-      "url": "https://silpo.ua/product/ganchirky-home-care-dlia-prybyrannia-32kh32-sm-979822"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Mucho Mas Tinto червоне",
-      "oldPrice": 429,
-      "newPrice": 309,
-      "discount": 28,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/c48ef9ea-5d08-40b0-bf0d-718c2eb699b6.png",
-      "url": "https://silpo.ua/product/vyno-mucho-mas-tinto-chervone-891238"
+      "url": "https://www.atbmarket.com/product/viski-05-l-ballantines-finest-40-ob-skbut"
     },
     {
       "store": "Фора",
-      "title": "Серветки вологі Favore з ароматом зеленого чаю, 15шт",
-      "oldPrice": 15.12,
-      "newPrice": 10.9,
-      "discount": 28,
-      "image": "https://content.fora.ua/app/no_photo.png",
-      "url": "https://fora.ua/product/servetky-vologi-favore-z-aromatom-zelenogo-chaiu-978221"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO City Ремікс вертольотів, пожежних машин і підводних човнів 60462",
-      "oldPrice": 2999,
-      "newPrice": 2190,
+      "title": "Булочки Київхліб Малятко 1 ґ 6 шт., 300г",
+      "oldPrice": 28.9,
+      "newPrice": 21.12,
       "discount": 27,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/66d85135-dab9-41a2-a986-f50c91871f1e.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-city-remiks-vertolotiv-pozhezhnykh-mashyn-i-pidvodnykh-chovniv-60462-978950"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Friends Тусовка у будиночку дружби на дереві 42652",
-      "oldPrice": 3899,
-      "newPrice": 2896,
-      "discount": 26,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/36db162f-5008-4d2e-aa06-1d52352ed893.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-friends-tusovka-u-budynochku-druzhby-na-derevi-42652-992151"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Перець чорний Потойбіччя Сільпо «Тупий перець» мелений",
-      "oldPrice": 73.99,
-      "newPrice": 54.99,
-      "discount": 26,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1d9c72ff-d1cd-4248-a23c-4dd8d29f407e.png",
-      "url": "https://silpo.ua/product/perets-chornyi-potoibichchia-silpo-melenyi-1044019"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Тістечко Ковбаска Червоний оксамит",
-      "oldPrice": 199,
-      "newPrice": 149,
-      "discount": 25,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/8ae05c4a-8f2e-49cc-a79b-a52c021073df.png",
-      "url": "https://silpo.ua/product/tistechko-kovbaska-chervonyi-oksamyt-1024833"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Торт Лінива шуба",
-      "oldPrice": 239,
-      "newPrice": 179,
-      "discount": 25,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/536e7de6-4247-4289-819a-7af63d228876.png",
-      "url": "https://silpo.ua/product/tort-linyva-shuba-1036578"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Лосьйон Apivita (Апівіта) Заспокійливий та зволожуючий для обличчя 200 мл",
-      "oldPrice": 975.09,
-      "newPrice": 729.04,
-      "discount": 25,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/53dbbf42-6d38-4097-9d46-4a417ea6a069.jpg",
-      "url": "https://silpo.ua/product/br-losyon-apivita-apivita-zaspokiilivii-ta-zvolozhujuchii-dlja-oblichchja-200-ml"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сухарі панірувальні Потойбіччя Сільпо «Крихти зі столу» пшеничні",
-      "oldPrice": 15.99,
-      "newPrice": 11.99,
-      "discount": 25,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/ad69598d-4780-4fd6-b238-9411e9d58fdc.png",
-      "url": "https://silpo.ua/product/sukhari-paniruvalni-potoibichchia-silpo-pshenychni-1044018"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Набір Home&Care ножі 3 шт. +дошка",
-      "oldPrice": 999,
-      "newPrice": 749,
-      "discount": 25,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/ea22f1cb-4830-48ef-9259-3849e766d549.png",
-      "url": "https://silpo.ua/product/nabir-home-care-nozhi-3-sht-doshka-1005455"
-    },
-    {
-      "store": "АТБ",
-      "title": "Набip пoдаpункoвий 560г Roshen Різдвяний Ярмарок к/уп",
-      "oldPrice": 299.9,
-      "newPrice": 224.9,
-      "discount": 25,
       "image": "",
-      "url": "https://atbmarket.com/product/nabip-podapunkovij-560g-roshen-rizdvanij-armarok-kup"
+      "url": "https://fora.ua/product/bulochky-kyivkhlib-maliatko-1-g-6-sht-1018778"
     },
     {
       "store": "Сільпо",
-      "title": "Тістечко Ковбаска Солона карамель",
-      "oldPrice": 119,
-      "newPrice": 89.99,
-      "discount": 24,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1018c746-56d4-495c-b71f-67352eda66cd.png",
-      "url": "https://silpo.ua/product/tistechko-kovbaska-solona-karamel-1024832"
+      "title": "Ікра лососева Norven Форелі зерниста",
+      "oldPrice": 939,
+      "newPrice": 699,
+      "discount": 26,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/c8c3c108-2e7a-4c52-b7c1-5aff1a884b3b.png",
+      "url": "https://silpo.ua/product/ikra-lososeva-norven-foreli-zernysta-739881"
     },
     {
       "store": "Сільпо",
-      "title": "Тістечка Ліниві сніжки",
-      "oldPrice": 89.99,
-      "newPrice": 67.99,
-      "discount": 24,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b7f6b751-cac0-46b3-8827-c7f75bc40b31.png",
-      "url": "https://silpo.ua/product/tistechka-linyvi-snizhky-1036579"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Baronia de Turis Vina Poniente Blanco",
-      "oldPrice": 449,
-      "newPrice": 339,
-      "discount": 24,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/536d832e-ea34-4f2f-8e81-ea426ff23265.png",
-      "url": "https://silpo.ua/product/vyno-baronia-de-turis-vina-poniente-blanco-746237"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Marques de Carano Gran Seleccion Macabeo",
-      "oldPrice": 289,
-      "newPrice": 219,
-      "discount": 24,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/91cb3e40-da88-4c06-b078-6a7c1741dc31.png",
-      "url": "https://silpo.ua/product/vyno-marques-de-carano-gran-seleccion-macabeo-734216"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Мед натуральний «Премія»® квітковий різнотрав'я",
-      "oldPrice": 184,
-      "newPrice": 139,
-      "discount": 24,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/744fbde5-9e32-4bc8-ab19-ab43e9514416.png",
-      "url": "https://silpo.ua/product/med-naturalnyi-premiia-kvitkovyi-riznotrav-ia-702655"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Speed Champions Автомобіль для перегонів McLaren F1® Team MCL38 77251",
-      "oldPrice": 1399,
-      "newPrice": 1084,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e8a226b2-d474-4171-b8c8-2bda8d846ac4.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-speed-champions-avtomobil-dlia-peregoniv-mclaren-f1-team-mcl38-77251-980694"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Speed Автомобіль для перегонів F1® Oracle Red Bull Racing RB20 77243",
-      "oldPrice": 1399,
-      "newPrice": 1084,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/198ded4a-6e83-4b33-9c6e-70bc75826da8.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-speed-avtomobil-dlia-peregoniv-f1-oracle-red-bull-racing-rb20-77243-980697"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Don Luciano Tempranillo Red",
-      "oldPrice": 219,
-      "newPrice": 169,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/c6af3686-355f-4f49-b5b3-cf393a951bfb.png",
-      "url": "https://silpo.ua/product/vyno-don-luciano-tempranillo-red-835935"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Don Simon Red dry червоне сухе",
-      "oldPrice": 199,
-      "newPrice": 154,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/33183ea5-bc89-4201-bfc6-f90c2d84c0ad.png",
-      "url": "https://silpo.ua/product/vyno-don-simon-red-dry-chervone-sukhe-655182"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Don Simon червоне напівсолодке",
-      "oldPrice": 199,
-      "newPrice": 154,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/044b9b06-e7b3-4e1e-b265-f2a633b301a5.png",
-      "url": "https://silpo.ua/product/vyno-don-simon-chervone-napivsolodke-924669"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Mucho Mas rose",
-      "oldPrice": 399,
-      "newPrice": 309,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/75743aef-299e-4d2d-9242-dc138085eb0e.png",
-      "url": "https://silpo.ua/product/vyno-mucho-mas-rose-928042"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Чай обліпиховий «Премія»® концентрований д/п",
-      "oldPrice": 38.99,
-      "newPrice": 29.99,
-      "discount": 23,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/6f6cd369-3682-40dc-b53a-60ea63b00c78.png",
-      "url": "https://silpo.ua/product/chai-oblipykhovyi-premiia-kontsentrovanyi-d-p-911507"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Iconic Вантажівка Санти 40746",
-      "oldPrice": 949,
-      "newPrice": 743,
-      "discount": 22,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/f25c1838-5db4-4ab0-a021-329b788872ab.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-iconic-vantazhivka-santy-40746-992280"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO City Різдвяний календар 2025 60475",
-      "oldPrice": 1289,
-      "newPrice": 1009,
-      "discount": 22,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/cdced20c-2e76-4845-8a18-72899aa8cd6d.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-city-rizdvianyi-kalendar-2025-60475-992322"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Ківш Eat&Drink сірий 16 см 988485",
-      "oldPrice": 549,
-      "newPrice": 429,
-      "discount": 22,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2a1415bc-5195-468f-9a36-a4fc6c8428b5.png",
-      "url": "https://silpo.ua/product/kivsh-eat-drink-siryi-16-sm-988485-988485"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Гранат «Особливий» азербайджанський",
-      "oldPrice": 17.4,
-      "newPrice": 13.75,
-      "discount": 21,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/ad4f9eed-ab8b-49a4-abbe-f35344885569.png",
-      "url": "https://silpo.ua/product/granat-osoblyvyi-azerbaidzhanskyi-517401"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Reservado Rioja біле",
-      "oldPrice": 329,
+      "title": "Ковбаса Глобино Українська с/к в/ґ",
+      "oldPrice": 349,
       "newPrice": 259,
-      "discount": 21,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/7cb444e0-9876-41c4-ba0d-f80b70bac03b.png",
-      "url": "https://silpo.ua/product/vyno-reservado-rioja-bile-952353"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Penasol Prisma White",
-      "oldPrice": 239,
-      "newPrice": 189,
-      "discount": 21,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/6cc8a558-135d-4d2b-ac07-316d9bddd6ab.png",
-      "url": "https://silpo.ua/product/vyno-penasol-prisma-white-675947"
+      "discount": 26,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/7e0d9a13-92e1-44cb-b5de-54dd823f19a1.png",
+      "url": "https://silpo.ua/product/kovbasa-globyno-ukrainska-s-k-v-g-949391"
     },
     {
       "store": "АТБ",
-      "title": "Вода 1,25л Боржомі мінеральна сильногазована",
-      "oldPrice": 107.3,
-      "newPrice": 84.7,
+      "title": "Віскі 0,5л Jack Daniels 40%",
+      "oldPrice": 667,
+      "newPrice": 499,
+      "discount": 25,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/viski-05l-jack-daniels-40"
+    },
+    {
+      "store": "АТБ",
+      "title": "Лікер 0,5л Jack Daniels Теnnessee Honey 35%",
+      "oldPrice": 667,
+      "newPrice": 499,
+      "discount": 25,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/liker-05l-jack-daniels-tennessee-honey-35"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Напій на основі рому Bacardi Spiced",
+      "oldPrice": 749,
+      "newPrice": 569,
+      "discount": 24,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/cceb0768-17f8-43ab-a2a6-a7b0c51b0661.png",
+      "url": "https://silpo.ua/product/napii-na-osnovi-romu-bacardi-spiced-803321"
+    },
+    {
+      "store": "АТБ",
+      "title": "Ковбаски 0,6 кг для гриля #ЦЕМ'ЯСО Мюнхенські свинячі охолоджені газ/упак",
+      "oldPrice": 151.8,
+      "newPrice": 115.9,
+      "discount": 24,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/kovbaski-06-kg-dla-grila-ce-maso-munhenski-svinaci-oholodzeni-gazupak"
+    },
+    {
+      "store": "Сільпо",
+      "title": "Вермут Martini Bianco",
+      "oldPrice": 519,
+      "newPrice": 399,
+      "discount": 23,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/edc26d0a-a72f-44f1-8741-705ae8924d90.png",
+      "url": "https://silpo.ua/product/vermut-martini-bianco-28900"
+    },
+    {
+      "store": "АТБ",
+      "title": "Настоянка 0,5л Nemiroff Медова з перцем 40%",
+      "oldPrice": 163,
+      "newPrice": 125.9,
+      "discount": 23,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/nastoanka-05l-nemiroff-medova-z-percem-stof-40"
+    },
+    {
+      "store": "АТБ",
+      "title": "Шашлик #ЦЕМ'ЯСО Кавказький в маринаді охолоджений вак/упак",
+      "oldPrice": 274.59,
+      "newPrice": 217.89,
       "discount": 21,
       "image": "",
-      "url": "https://atbmarket.com/product/voda-125l-borzomi-mineralna-silnogazovana"
+      "url": "https://www.atbmarket.com/product/saslik-lembergmit-kavkazkij-v-marinadi-oholodzenij-vakupak"
+    },
+    {
+      "store": "АТБ",
+      "title": "Вода 0,5 л Боржомі мінеральна сильногазована",
+      "oldPrice": 80.9,
+      "newPrice": 63.9,
+      "discount": 21,
+      "image": "",
+      "url": "https://www.atbmarket.com/product/voda-05-l-borzomi-mineralna-silnogazovana"
+    },
+    {
+      "store": "Фора",
+      "title": "Корм для котів Felix Fantastic з фореллю та зеленою квасолею, 85г",
+      "oldPrice": 21.6,
+      "newPrice": 17.12,
+      "discount": 21,
+      "image": "",
+      "url": "https://fora.ua/product/korm-dlia-kotiv-felix-fantastic-z-forelliu-ta-zelenoiu-kvasoleiu-878791"
     },
     {
       "store": "Сільпо",
-      "title": "Solgar (Солгар) Milk Thistle (Розторопша плямиста) капсули №50",
-      "oldPrice": 702.11,
-      "newPrice": 561.68,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/7a8c3d1e-323b-4234-9ad8-bf418d25ed8b.jpg",
-      "url": "https://silpo.ua/product/br-solgar-solgar-milk-thistle-roztoropsha-pljamista-kapsuli-50"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Solgar (Солгар) Artichoke Leaf Extract (Екстракт з листя артишоку) капсули №60",
-      "oldPrice": 727.29,
-      "newPrice": 581.82,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e1469865-dedc-4c36-8716-d106e3e9c8b6.jpg",
-      "url": "https://silpo.ua/product/br-solgar-solgar-artichoke-leaf-extract-ekstrakt-z-listja-artishoku-kapsuli-60"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Disney Стіч 43249",
-      "oldPrice": 3249,
-      "newPrice": 2599,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2cff3f3d-3f68-4628-94a8-eedccce1b356.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-disney-stich-43249-968388"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Speed Champions Автомобіль для перегонів F1® Ferrari SF-24 77242",
-      "oldPrice": 1329,
-      "newPrice": 1063,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/914f5158-e0bc-4e3b-b999-db0545956b24.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-speed-champions-avtomobil-dlia-peregoniv-f1-ferrari-sf-24-77242-980695"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Harry Potter Пригоди на Лицарському автобусі 76446",
-      "oldPrice": 2499,
-      "newPrice": 1999,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2ce6fc92-19fe-4967-93f1-581a2fe9b2a6.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-harry-potter-prygody-na-lytsarskomu-avtobusi-76446-980700"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Friends Пригоди на фургоні дружби 42663",
-      "oldPrice": 2999,
-      "newPrice": 2399,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/248718d3-b8f3-4f21-8e55-be889642c2e9.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-friends-prygody-na-furgoni-druzhby-42663-992162"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO City Вантажівка F1 з автомобілями RB20 та AMR24 60445",
-      "oldPrice": 4999,
-      "newPrice": 3985,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/37ff5afd-dfcc-4cde-ba0a-4067ba50b70c.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-city-vantazhivka-f1-z-avtomobiliamy-rb20-ta-amr24-60445-992207"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Disney Princess Ваяна 2 Ай-Ай 43272",
-      "oldPrice": 1999,
-      "newPrice": 1590,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/899253d7-e5f5-4f64-b09f-b7163971266f.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-disney-princess-vaiana-2-ai-ai-43272-992232"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Ninjago Розбійник: Робот-вершник на драконі 71843",
-      "oldPrice": 3499,
-      "newPrice": 2806,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/8da3ece2-6b33-4b4c-9337-0604987b24a6.jpg",
-      "url": "https://silpo.ua/product/konstruktor-lego-ninjago-rozbiinyk-robot-vershnyk-na-drakoni-71843-992294"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Кекс Дуля з маком",
-      "oldPrice": 79.99,
-      "newPrice": 63.99,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/6146b216-51ae-4e0f-bdab-f6328606b392.png",
-      "url": "https://silpo.ua/product/keks-dulia-z-makom-1040658"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Антиолів'є «Ля Шрімп» з креветками, 180 г",
-      "oldPrice": 279,
-      "newPrice": 223.2,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b5a83524-33a8-4d80-9c9f-a3bbbcd20d59.jpg",
-      "url": "https://silpo.ua/product/salat-oliv-ie-z-krevetkoiu-1008502"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Кутя різдвяна, 235 г",
-      "oldPrice": 169,
-      "newPrice": 135.2,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/d8448484-6ad3-4971-b67a-5176b6db230d.jpg",
-      "url": "https://silpo.ua/product/kutia-rizdviana-944586"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Кутя різдвяна, 600 г",
-      "oldPrice": 289,
-      "newPrice": 231.2,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/d8448484-6ad3-4971-b67a-5176b6db230d.jpg",
-      "url": "https://silpo.ua/product/kutia-rizdviana-1070611"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Скребки кухонні Home&Care",
+      "title": "Авокадо Хасс стиглий",
       "oldPrice": 49.99,
       "newPrice": 39.99,
       "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/a938914d-9d18-4cc5-b585-50db086be16a.png",
-      "url": "https://silpo.ua/product/skrebky-kukhonni-home-care-979823"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/0e65c623-30ea-459e-a130-ed3321e9aa2a.png",
+      "url": "https://silpo.ua/product/avokado-khass-styglyi-838137"
     },
     {
       "store": "Сільпо",
-      "title": "Вино Castillo Lagomar white",
-      "oldPrice": 149,
-      "newPrice": 119,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/37b979a0-969c-4e17-9916-4ad359598b5a.png",
-      "url": "https://silpo.ua/product/vyno-castillo-lagomar-white-975416"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Індиче філе фермерське",
-      "oldPrice": 66.85,
-      "newPrice": 53.48,
-      "discount": 20,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/a32169ab-e4d4-42d5-812c-9bab8a8777d8.png",
-      "url": "https://silpo.ua/product/indyche-file-fermerske-809420"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Грейпфрут",
-      "oldPrice": 8.6,
-      "newPrice": 6.97,
+      "title": "Вода мінеральна Borjomi сильногазована",
+      "oldPrice": 99,
+      "newPrice": 79.99,
       "discount": 19,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/47fb7589-c5ea-4d1f-90c0-d6e45668739f.png",
-      "url": "https://silpo.ua/product/greipfrut-32549"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Йогурт «Молокія» білий по-грецьки густий 8%, стакан",
-      "oldPrice": 57.99,
-      "newPrice": 46.99,
-      "discount": 19,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/d151adb5-ac3b-4853-96bb-3f2c6fb6ff10.png",
-      "url": "https://silpo.ua/product/yogurt-molokiia-bilyi-po-gretsky-gustyi-8-stakan-839326"
-    },
-    {
-      "store": "АТБ",
-      "title": "Банан",
-      "oldPrice": 79.9,
-      "newPrice": 64.9,
-      "discount": 19,
-      "image": "",
-      "url": "https://atbmarket.com/product/banan-1-gat"
-    },
-    {
-      "store": "АТБ",
-      "title": "Гранат",
-      "oldPrice": 134.95,
-      "newPrice": 109.95,
-      "discount": 19,
-      "image": "",
-      "url": "https://atbmarket.com/product/granat-1gat"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Лимон",
-      "oldPrice": 9.3,
-      "newPrice": 7.63,
-      "discount": 18,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b539744c-f560-401b-92f8-30c70a04960a.png",
-      "url": "https://silpo.ua/product/lymon-32550"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Закуска YoFi! Hummus з томатами і базиліком з нуту",
-      "oldPrice": 90.99,
-      "newPrice": 74.61,
-      "discount": 18,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/606b96f1-06ce-4869-9e67-2f3a6bb2881c.png",
-      "url": "https://silpo.ua/product/zakuska-yofi-hummus-z-tomatamy-i-bazylikom-z-nutu-495359"
-    },
-    {
-      "store": "АТБ",
-      "title": "Ківі",
-      "oldPrice": 109.89,
-      "newPrice": 89.95,
-      "discount": 18,
-      "image": "",
-      "url": "https://atbmarket.com/product/kivi-vagove-1gat"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Creator 3in1 Дикі тварини: пандові 31165",
-      "oldPrice": 1999,
-      "newPrice": 1655,
-      "discount": 17,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/f0c8269b-1eef-4835-9b70-9665ee9221de.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-creator-3in1-dyki-tvaryny-pandovi-31165-978951"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Ікра лососева «Спецпосол» з/б",
-      "oldPrice": 2299,
-      "newPrice": 1899,
-      "discount": 17,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/c919d37e-c142-4b89-9142-a4060e7a74b5.png",
-      "url": "https://silpo.ua/product/ikra-lososeva-spetsposol-z-b-734154"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Яйця курячі Ситий двір С2",
-      "oldPrice": 59.99,
-      "newPrice": 49.99,
-      "discount": 17,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/d91a7ab3-850d-451d-a494-568fb7dfaecb.png",
-      "url": "https://silpo.ua/product/yaitsia-kuriachi-sytyi-dvir-s2-1033507"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/6810aa6e-214a-4811-a2ad-4cbdc75f4ecf.png",
+      "url": "https://silpo.ua/product/voda-mineralna-borjomi-sylnogazovana-906"
     },
     {
       "store": "Сільпо",
@@ -1282,390 +769,75 @@
     },
     {
       "store": "Сільпо",
-      "title": "Свинячий окіст без кістки",
-      "oldPrice": 21.9,
-      "newPrice": 18.4,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/026b9a57-bb87-4982-8e8b-6ef36d0848eb.png",
-      "url": "https://silpo.ua/product/svyniachyi-okist-bez-kistky-12607"
+      "title": "Лікер Jack Daniel's Tennessee Honey Liqueur",
+      "oldPrice": 1199,
+      "newPrice": 999,
+      "discount": 17,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/3fbb5642-603c-4595-96f9-b8eb6190201f.png",
+      "url": "https://silpo.ua/product/liker-jack-daniel-s-tennessee-honey-liqueur-726428"
     },
     {
       "store": "Сільпо",
-      "title": "Конструктор LEGO Technic Позашляховик Ford Bronco 42213",
-      "oldPrice": 2999,
-      "newPrice": 2529,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3d6ceffb-25c5-4a23-b39a-f8fcf14ee4f7.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-technic-pozashliakhovyk-ford-bronco-42213-992163"
+      "title": "Лікер Jack Daniel's Tennessee Apple",
+      "oldPrice": 1199,
+      "newPrice": 999,
+      "discount": 17,
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/17e7aef4-64ed-4f1c-b721-e440b38167a9.png",
+      "url": "https://silpo.ua/product/liker-jack-daniel-s-tennessee-apple-956317"
     },
     {
       "store": "Сільпо",
-      "title": "Конструктор LEGO Star Wars Ґроґу в повітряній колисці 75403",
-      "oldPrice": 4999,
-      "newPrice": 4215,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b71b0ecc-ec0f-469c-89ee-909eb71290ae.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-star-wars-grogu-v-povitrianii-kolystsi-75403-992223"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Качка пекінська свіжоморожена",
-      "oldPrice": 25.9,
-      "newPrice": 21.76,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/f11bc190-5ab7-489e-8d54-37a988cff19d.png",
-      "url": "https://silpo.ua/product/kachka-pekinska-svizhomorozhena-469496"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Castillo Lagomar Rose",
-      "oldPrice": 154,
-      "newPrice": 129,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/5abb9f20-73a5-44bb-b89a-32fa82f27db8.png",
-      "url": "https://silpo.ua/product/vyno-castillo-lagomar-rose-975417"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Вино Don Luciano Tempranillo Crianza червоне",
-      "oldPrice": 249,
-      "newPrice": 209,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/80fff5e5-6015-47fb-a1c5-67fd54da1966.png",
-      "url": "https://silpo.ua/product/vyno-don-luciano-tempranillo-crianza-chervone-952352"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка Sambucol Kids желейки з чорної бузини",
-      "oldPrice": 739,
-      "newPrice": 619,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/f8a8f212-6c2a-4b42-ad56-a8890820c3fd.png",
-      "url": "https://silpo.ua/product/dobavka-sambucol-kids-zheleiky-z-chornoi-buzyny-1039298"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Журавлина в'ялена",
-      "oldPrice": 159,
-      "newPrice": 133.56,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/51e9e562-f52b-4aac-ae51-3f81540fb33b.png",
-      "url": "https://silpo.ua/product/zhuravlyna-v-ialena-875397"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Вітамін D3 2000 МО",
-      "oldPrice": 354,
-      "newPrice": 299,
-      "discount": 16,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3a37dc67-b1f3-426d-b69f-0fc377ed4afb.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-vitamin-d3-2000-mo-949522"
-    },
-    {
-      "store": "АТБ",
-      "title": "Хурма Піраміда 1 гат",
-      "oldPrice": 128.9,
-      "newPrice": 107.95,
-      "discount": 16,
-      "image": "",
-      "url": "https://atbmarket.com/product/hurma-piramida-1-gat"
-    },
-    {
-      "store": "АТБ",
-      "title": "Клементин 1 гат",
-      "oldPrice": 94.95,
-      "newPrice": 79.9,
-      "discount": 16,
-      "image": "",
-      "url": "https://atbmarket.com/product/klementin-1-gat"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Конструктор LEGO Technic Ferrari FXX K 42212",
-      "oldPrice": 2999,
-      "newPrice": 2549,
+      "title": "Перець червоний",
+      "oldPrice": 22.9,
+      "newPrice": 19.4,
       "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/8b11bcb7-1cce-47ab-80e6-3f561da8c3f1.png",
-      "url": "https://silpo.ua/product/konstruktor-lego-technic-ferrari-fxx-k-42212-992293"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/dd451510-588d-4bf1-afa7-c9b5b2eeeb4b.png",
+      "url": "https://silpo.ua/product/perets-chervonyi-32887"
     },
     {
       "store": "Сільпо",
-      "title": "Сніданок філософа",
-      "oldPrice": 329,
-      "newPrice": 279.65,
-      "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3df445b4-632f-44c6-9be6-0d075aa5e4fb.png",
-      "url": "https://silpo.ua/product/snidanok-filosofa-1009182"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Тост з баликом та карамелізованою цибулею",
-      "oldPrice": 199,
-      "newPrice": 169.15,
-      "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2254fc47-5c61-40c5-a91b-d1cddb9948b1.png",
-      "url": "https://silpo.ua/product/tost-z-balykom-ta-karamelizovanoiu-tsybuleiu-945226"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка Sambucol Kids сироп із чорною бузиною та вітаміном C",
-      "oldPrice": 659,
-      "newPrice": 559,
-      "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/2c6227c6-a8b2-4676-a00d-84ed3e634ef2.png",
-      "url": "https://silpo.ua/product/dobavka-sambucol-kids-syrop-iz-chornoiu-buzynoiu-ta-vitaminom-c-1039299"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Біотин 5000 мкг",
-      "oldPrice": 399,
-      "newPrice": 339,
-      "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/f1407b0d-4609-4225-91cb-55644eed98a2.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-biotyn-5000-mkg-949520"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Вітамін C 500 мг з Ацеролою",
-      "oldPrice": 334,
-      "newPrice": 284,
-      "discount": 15,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/a36efd9c-a9e7-4f70-9079-fefc45197b4d.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-vitamin-c-500-mg-z-atseroloiu-949521"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Solgar (Солгар) Glucosamine Chondroitin Complex (Глюкозамін з хондроїтином) таблетки №75",
-      "oldPrice": 1726.67,
-      "newPrice": 1491.21,
-      "discount": 14,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1a293a84-58bd-4708-a16a-c0e07f712775.jpg",
-      "url": "https://silpo.ua/product/br-solgar-solgar-glucosamine-chondroitin-complex-gljukozamin-z-khondroitinom-tabletki-75"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Multivit Kids",
-      "oldPrice": 219,
-      "newPrice": 189,
-      "discount": 14,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/e9a02c01-ef72-41ac-9cff-71013397b3c9.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-multivit-kids-949516"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Multivit",
-      "oldPrice": 219,
-      "newPrice": 189,
-      "discount": 14,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/09a527bf-2c74-47b2-b90a-a25a4ca3354a.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-multivit-949517"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Кекс Loison Панеттоне з шоколадними краплями та кремом",
-      "oldPrice": 2399,
-      "newPrice": 2099,
-      "discount": 13,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/a1a00c84-3f13-42c3-9572-120d8db8a688.png",
-      "url": "https://silpo.ua/product/keks-loison-panettone-z-shokoladnymy-krapliamy-ta-kremom-1001512"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Крупа гречана Ситий двір ядриця",
-      "oldPrice": 103.99,
-      "newPrice": 89.99,
-      "discount": 13,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/fffea958-ffcf-450f-bbca-1a143b084c31.png",
-      "url": "https://silpo.ua/product/krupa-grechana-sytyi-dvir-iadrytsia-961183"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Active",
-      "oldPrice": 229,
-      "newPrice": 199,
-      "discount": 13,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/4da9d0ad-99c6-4b71-a10f-c1a3ddb129b2.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-active-949514"
-    },
-    {
-      "store": "АТБ",
-      "title": "Яблуко Ред Чіф 1 гат",
-      "oldPrice": 29.9,
-      "newPrice": 25.9,
-      "discount": 13,
-      "image": "",
-      "url": "https://atbmarket.com/product/abluko-red-cif-1-gat"
-    },
-    {
-      "store": "АТБ",
-      "title": "Апельсин",
-      "oldPrice": 85.9,
-      "newPrice": 74.95,
-      "discount": 13,
-      "image": "",
-      "url": "https://atbmarket.com/product/apelsin-vag-1-gat"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Пудинг Волошкове поле Protein зі смаком полуниці 2,2% стакан",
-      "oldPrice": 73.49,
-      "newPrice": 64.99,
+      "title": "Ківі Голд кошик",
+      "oldPrice": 79.9,
+      "newPrice": 69.99,
       "discount": 12,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/772366ee-a423-40a3-8feb-c864eef1b2c7.png",
-      "url": "https://silpo.ua/product/pudyng-voloshkove-pole-protein-smak-polunytsi-2-2-stakan-1024342"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/896343b6-46cb-4187-bfaf-0bcc32c0a457.png",
+      "url": "https://silpo.ua/product/kivi-gold-koshyk-340212"
     },
     {
       "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Волосся, шкіра та нігті",
-      "oldPrice": 454,
-      "newPrice": 399,
-      "discount": 12,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1c72a7b7-59cc-4ad2-900b-506f52ce2e2b.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-volossia-shkira-ta-nigti-949523"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Мелатонін 1,5 мг",
-      "oldPrice": 259,
-      "newPrice": 229,
-      "discount": 12,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/9bcf844b-a949-4d4b-b4b9-eb3ea48332af.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-melatonin-1-5-mg-949526"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NORDWAY Cardio OMEGA-3 1000 мг",
-      "oldPrice": 549,
-      "newPrice": 484,
-      "discount": 12,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/5d838af7-8009-41ec-aa0a-7fe7e2622e57.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-nordway-cardio-omega-3-1000-mg-996130"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Кекс Loison «Панеттоне» з родзинками і мандариновими цукатами",
-      "oldPrice": 1799,
-      "newPrice": 1599,
-      "discount": 11,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/5134d440-0582-46cd-9a08-c1f6b3b46467.png",
-      "url": "https://silpo.ua/product/keks-loison-panettone-z-rodzynkamy-i-mandarynovymy-tsukatamy-914031"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Vitamin C",
-      "oldPrice": 184,
-      "newPrice": 164,
-      "discount": 11,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/94f31c43-7af1-4834-b1a4-0e81687de85b.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-vitamin-c-949519"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Іграшка Elfiki Ельфік Пуффі Christmas",
-      "oldPrice": 1429,
-      "newPrice": 1286,
+      "title": "Ананас преміум",
+      "oldPrice": 299,
+      "newPrice": 269,
       "discount": 10,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3860ff02-a991-43c1-8614-c5ff7ab1eb02.png",
-      "url": "https://silpo.ua/product/igrashka-elfiki-elfik-puffi-christmas-1037288"
+      "image": "https://images.silpo.ua/v2/products/300x300/origin/72a7c508-d4e2-4ce6-8dcf-930953f94b85.png",
+      "url": "https://silpo.ua/product/ananas-premium-658973"
     },
     {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Magnesium + B6",
-      "oldPrice": 199,
-      "newPrice": 179,
-      "discount": 10,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/1b2da192-dfef-4870-b85c-24dbe307c26a.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-magnesium-b6-949515"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL КІДС Мультивітамін для дітей",
-      "oldPrice": 354,
-      "newPrice": 319,
-      "discount": 10,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/9114bb9e-1921-4803-839f-52f914c36618.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-kids-multyvitamin-dlia-ditei-949524"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Добавка дієтична NOVEL Мультивітаміни",
-      "oldPrice": 579,
-      "newPrice": 519,
-      "discount": 10,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/c1e1e2b9-2f43-4fa0-8a6c-b7bff343db9a.png",
-      "url": "https://silpo.ua/product/dobavka-diietychna-novel-multyvitaminy-949527"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сир «Премія»® Гауда 45% брусок",
-      "oldPrice": 54.9,
-      "newPrice": 49.9,
-      "discount": 9,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b2a21d79-7ef3-4478-aab7-5c9cc25db0ac.png",
-      "url": "https://silpo.ua/product/syr-premiia-gauda-45-brusok-1008071"
-    },
-    {
-      "store": "АТБ",
-      "title": "Перець солодкий червоний",
-      "oldPrice": 218.9,
-      "newPrice": 199.95,
-      "discount": 9,
+      "store": "Фора",
+      "title": "Яблуко Гала, кг",
+      "oldPrice": 24.9,
+      "newPrice": 24.12,
+      "discount": 3,
       "image": "",
-      "url": "https://atbmarket.com/product/perec-solodkij-cervonij-1-gat"
+      "url": "https://fora.ua/product/yabluko-gala-142571"
     },
     {
-      "store": "АТБ",
-      "title": "Виноград синій",
-      "oldPrice": 109.95,
-      "newPrice": 99.89,
-      "discount": 9,
+      "store": "Фора",
+      "title": "Батон Київхліб Пшеничний половинка нарізаний, 250г",
+      "oldPrice": 21.7,
+      "newPrice": 21.12,
+      "discount": 3,
       "image": "",
-      "url": "https://atbmarket.com/product/vinograd-sinij-1-gat"
+      "url": "https://fora.ua/product/baton-kyivkhlib-pshenychnyi-polovynka-narizanyi-959754"
     },
     {
-      "store": "Сільпо",
-      "title": "Хліб Ситий двір Пшеничний нарізаний",
-      "oldPrice": 29.99,
-      "newPrice": 27.49,
-      "discount": 8,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/3c3d38a6-fa9a-47e6-8889-4304aa6f9d4b.png",
-      "url": "https://silpo.ua/product/khlib-sytyi-dvir-pshenychnyi-narizanyi-1015555"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Сангрія Penasol призма",
-      "oldPrice": 199,
-      "newPrice": 184,
-      "discount": 8,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/b836fb76-fa2d-40b9-ab67-a6bb1a079f93.png",
-      "url": "https://silpo.ua/product/sangriia-penasol-pryzma-467381"
-    },
-    {
-      "store": "АТБ",
-      "title": "Мандарин Нова",
-      "oldPrice": 85.95,
-      "newPrice": 79.9,
-      "discount": 7,
-      "image": "",
-      "url": "https://atbmarket.com/product/mandarin-nova-vag-41-gat"
-    },
-    {
-      "store": "Сільпо",
-      "title": "Яйця курячі Потойбіччя Сільпо «Всі бісять?» С0",
-      "oldPrice": 85.99,
-      "newPrice": 81.99,
-      "discount": 5,
-      "image": "https://images.silpo.ua/v2/products/300x300/origin/ca31ef0e-7c13-4c62-a105-029053e6535c.png",
-      "url": "https://silpo.ua/product/yaitsia-kuriachi-potoibichchia-silpo-s0-1043549"
-    },
-    {
-      "store": "АТБ",
-      "title": "Авокадо Хаас вагове 1 гат",
-      "oldPrice": 199.95,
-      "newPrice": 189.95,
-      "discount": 5,
-      "image": "",
-      "url": "https://atbmarket.com/product/avokado-haas-vagove-1-gat"
+      "store": "Фора",
+      "title": "Картопля рожева, кг",
+      "oldPrice": 24.9,
+      "newPrice": 24.12,
+      "discount": 3,
+      "image": "https://content.fora.ua/sku/ecommerce/34/480x480wwm/342750_480x480wwm_2454f2fc-b3ab-9ddd-8918-a4ae6b4d1e4a.png",
+      "url": "https://fora.ua/product/kartoplia-rozheva-342750"
     }
   ]
 }
