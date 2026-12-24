@@ -31,7 +31,7 @@ async function closePopups(page) {
 async function scrapeNovus(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://zakaz.ua', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.goto('https://novus.zakaz.ua/uk/promotions/', { waitUntil: 'domcontentloaded', timeout: 35000 });
     await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
@@ -61,7 +61,7 @@ async function scrapeNovus(ctx) {
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
       if (p.n > 0 && d > 0 && d < 90) {
         seen.add(p.title);
-        items.push({ store: 'Novus', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://zakaz.ua' + p.href });
+        items.push({ store: 'Novus', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://novus.zakaz.ua' + p.href });
       }
     }
   } catch (e) { console.error('Novus:', e.message); } finally { await page.close(); }
@@ -71,7 +71,7 @@ async function scrapeNovus(ctx) {
 async function scrapeSilpo(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://silpo.ua', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 35000 });
     await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
@@ -99,7 +99,7 @@ async function scrapeSilpo(ctx) {
 async function scrapeATB(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://atbmarket.com', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 35000 });
     await page.waitForTimeout(4000);
     await closePopups(page);
     await scroll(page);
@@ -121,7 +121,7 @@ async function scrapeATB(ctx) {
       const d = p.o > p.n ? Math.round(((p.o - p.n) / p.o) * 100) : 0;
       if (p.n > 0 && d > 0 && d < 90) {
         seen.add(p.title);
-        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: 'https://atbmarket.com' + p.href });
+        items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: 'https://www.atbmarket.com' + p.href });
       }
     }
   } catch (e) { console.error('ATB:', e.message); } finally { await page.close(); }
@@ -131,7 +131,7 @@ async function scrapeATB(ctx) {
 async function scrapeFora(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
-    await page.goto('https://fora.ua', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 35000 });
     await page.waitForTimeout(4500);
     await closePopups(page);
     await scroll(page);
@@ -198,18 +198,19 @@ async function main() {
       ).join('\n\n');
 
       try {
-        await axios.post('https://telegram.org' + TG_BOT_TOKEN + '/sendMessage', {
+        await axios.post('https://api.telegram.org/bot' + TG_BOT_TOKEN + '/sendMessage', {
           chat_id: TG_CHAT_ID,
           text: text,
-parse_mode: 'HTML',
-disable_web_page_preview: true
-});
-console.log('Успішно відправлено в Telegram!');
-} catch (e) {
-console.error('Помилка Telegram:', e.response?.data || e.message);
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+        console.log('Успішно відправлено в Telegram!');
+      } catch (e) {
+        console.error('Помилка Telegram:', e.response?.data || e.message);
+      }
+    }
+  }
+  process.exit(0);
 }
-}
-}
-process.exit(0);
-}
+
 main();
