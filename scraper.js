@@ -32,7 +32,9 @@ async function scrapeSilpo(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
     await page.goto('https://silpo.ua/offers/cinotyzhyky', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
+    // Чекаємо, поки на сторінці справді з'являться ціни
+    await page.waitForSelector('.product-card-price__displayOldPrice', { state: 'attached', timeout: 20000 });
+    await page.waitForTimeout(1000);
     await closePopups(page);
     await scroll(page);
     await page.waitForTimeout(1500);
@@ -52,7 +54,7 @@ async function scrapeSilpo(ctx) {
         items.push({ store: 'Сільпо', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://silpo.ua' + p.href });
       }
     }
-  } catch (e) { console.error('Silpo:', e.message); } finally { await page.close(); }
+  } catch (e) { console.error('Silpo:', e.message, '| сторінка:', await page.title().catch(() => '?')); } finally { await page.close(); }
   return items;
 }
 
@@ -152,6 +154,20 @@ async function scrapeFora(ctx) {
   return items;
 }
 
+// Якщо магазин повернув 0 товарів, пробуємо ще (до 3 разів), але не довше
+// 2,5 хв від старту: весь workflow обмежений 5 хвилинами
+const startedAt = Date.now();
+async function withRetry(name, scrape, ctx) {
+  for (let attempt = 1; ; attempt++) {
+    const items = await scrape(ctx);
+    if (items.length > 0) return items;
+    const canRetry = attempt < 3 && Date.now() - startedAt < 150000;
+    console.error(name + ': 0 товарів, спроба ' + attempt + (canRetry ? ', повторюю' : ', здаюся'));
+    if (!canRetry) return items;
+    await new Promise(r => setTimeout(r, 5000));
+  }
+}
+
 async function main() {
   const browser = await chromium.launch({ headless: true });
   const ctx = await browser.newContext({
@@ -161,9 +177,9 @@ async function main() {
   });
 
   const [silpo, atb, fora] = [
-    await scrapeSilpo(ctx),
-    await scrapeATB(ctx),
-    await scrapeFora(ctx)
+    await withRetry('Silpo', scrapeSilpo, ctx),
+    await withRetry('ATB', scrapeATB, ctx),
+    await withRetry('Fora', scrapeFora, ctx)
   ];
   await browser.close();
 
