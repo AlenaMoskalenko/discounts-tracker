@@ -68,7 +68,7 @@ async function scrapeATB(ctx) {
     const list = await page.evaluate(() => {
       const cards = Array.from(document.querySelectorAll('.catalog-item'));
       return cards.map(c => {
-        const img = c.querySelector('.catalog-item__img img');
+        const img = c.querySelector('img.catalog-item__img');
         const rawSrc = img?.getAttribute('data-src') || img?.getAttribute('src') || '';
         let image = '';
         if (rawSrc && !rawSrc.startsWith('data:') && !rawSrc.includes('blank')) {
