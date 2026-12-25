@@ -3,144 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Моніторинг знижок: АТБ, Сільпо, Фора</title>
+  <meta name="theme-color" content="#20264D">
+  <title>Знижки в АТБ, Сільпо та Форі</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect y='5' width='32' height='22' rx='3' fill='%23FFD91A'/><text x='16' y='23' font-size='19' font-weight='900' text-anchor='middle' font-family='Arial' fill='%2320264D'>%25</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --ink: #20264D;
+      --muted: #5D6485;
+      --tag: #FFD91A;
+      --sale: #C8102E;
+      --rail: #D5DAE6;
+      --rail-dark: #B4BCD0;
+      --paper: #FFFFFF;
+      --text: "Fira Sans", "Segoe UI", Roboto, sans-serif;
+      --price: "Fira Sans Extra Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f3f4f6; color: #1f2937; }
-    header { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 10; padding: 16px; }
-    .container { max-width: 1200px; margin: 0 auto; }
-    .top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
-    h1 { font-size: 22px; font-weight: 700; }
-    #lastUpdated { font-size: 12px; color: #6b7280; margin-top: 4px; }
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn { border: none; padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; background: #e5e7eb; color: #374151; transition: 0.2s; }
-    .filter-btn:hover { background: #d1d5db; }
-    .filter-btn.active { background: #2563eb; color: #fff; }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; }
-    input, select { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; background: #fff; }
-    input { flex: 1; min-width: 220px; }
-    main { padding: 20px 16px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
-    .card { background: #fff; border-radius: 12px; padding: 12px; text-decoration: none; color: inherit; box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s, box-shadow 0.15s; }
-    .card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-    .badge-store { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; color: #fff; }
-    .store-АТБ { background: #1e40af; }
-    .store-Сільпо { background: #f97316; }
-    .store-Фора { background: #dc2626; }
-    .badge-discount { background: #fee2e2; color: #b91c1c; font-size: 12px; font-weight: 800; padding: 3px 7px; border-radius: 6px; }
-    .img-box { height: 140px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; overflow: hidden; }
-    .img-box img { max-height: 100%; max-width: 100%; object-fit: contain; }
-    .title { font-size: 14px; line-height: 1.35; height: 38px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 10px; }
-    .prices { display: flex; align-items: baseline; gap: 8px; }
-    .new-price { font-size: 18px; font-weight: 700; color: #dc2626; }
-    .old-price { font-size: 13px; color: #9ca3af; text-decoration: line-through; }
-    .empty { text-align: center; padding: 40px; color: #6b7280; display: none; }
+    body { font-family: var(--text); font-size: 16px; line-height: 1.4; background: var(--paper); color: var(--ink); }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 3px solid #2F6BFF; outline-offset: 2px; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+    .masthead { background: var(--ink); color: #fff; }
+    .masthead .wrap { padding-top: 30px; padding-bottom: 28px; }
+    h1 { font-family: var(--price); font-weight: 800; font-size: clamp(42px, 7vw, 76px); line-height: .95; letter-spacing: -.005em; text-wrap: balance; }
+    .updated { margin-top: 12px; color: #C9CFE6; }
+    .updated p + p { color: var(--tag); }
+
+    .toolbar { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 2px solid var(--ink); }
+    .toolbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 12px; padding-bottom: 12px; }
+    .stores { display: flex; gap: 6px; }
+    .store-btn { display: flex; align-items: baseline; gap: 6px; min-height: 44px; padding: 9px 14px; border: 0; border-radius: 6px; background: transparent; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .store-btn:hover { background: #EDF0F7; }
+    .store-btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+    .store-btn span { font-weight: 400; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .store-btn[aria-pressed="true"] span { color: #C9CFE6; }
+    .find { display: flex; flex: 1 1 380px; min-width: 0; gap: 10px; }
+    .find input, .find select { height: 44px; padding: 0 12px; border: 1.5px solid var(--rail-dark); border-radius: 6px; background: #fff; }
+    .find input { flex: 1 1 0; width: 0; min-width: 0; }
+    .find input::placeholder { color: var(--muted); }
+    .find select { cursor: pointer; }
+
+    main.wrap { padding-top: 20px; padding-bottom: 64px; }
+    .count { color: var(--muted); margin-bottom: 8px; }
+
+    /* Полиця: картки стоять впритул, тож рейки зливаються в одну лінію */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(212px, 1fr)); row-gap: 28px; }
+    .item { display: flex; flex-direction: column; color: inherit; text-decoration: none; min-width: 0; }
+    .photo { height: 196px; padding: 16px 16px 0; display: flex; align-items: flex-end; justify-content: center; }
+    .photo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; object-position: bottom; }
+    .nophoto { align-self: center; color: var(--muted); font-size: 14px; }
+    .rail { background: linear-gradient(var(--rail) 0 14px, var(--rail-dark) 14px 17px, transparent 17px); padding: 5px 10px 0; }
+    .tag { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 10px 6px; background: var(--tag); border-radius: 3px; font-family: var(--price); box-shadow: 0 2px 0 #D9B400; }
+    .now { display: flex; align-items: flex-start; font-weight: 800; font-size: 52px; line-height: .86; letter-spacing: -.01em; font-variant-numeric: lining-nums; }
+    .now sup { font-size: 25px; line-height: .95; margin-left: 2px; letter-spacing: 0; }
+    .side { text-align: right; line-height: 1; }
+    .off { display: inline-block; padding: 3px 6px 2px; border-radius: 2px; background: var(--sale); color: #fff; font-weight: 800; font-size: 22px; white-space: nowrap; }
+    .was { display: block; margin-top: 4px; font-size: 19px; font-weight: 600; text-decoration: line-through; text-decoration-color: rgba(200, 16, 46, .75); text-decoration-thickness: 1.5px; }
+    .about { padding: 11px 12px 0; }
+    .name { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.32; overflow-wrap: anywhere; }
+    .item:hover .name { text-decoration: underline; text-underline-offset: 3px; }
+    .shop { margin-top: 5px; font-size: 14px; font-weight: 600; }
+    .shop-АТБ { color: #0B5CAD; } .shop-Сільпо { color: #B84700; } .shop-Фора { color: #007A3D; }
+
+    .empty { padding: 56px 0; max-width: 46ch; }
+    .empty h2 { font-family: var(--price); font-weight: 800; font-size: 36px; line-height: 1; margin-bottom: 8px; }
+    .empty button { margin-top: 18px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 6px; background: var(--ink); color: #fff; font-weight: 600; cursor: pointer; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 0 14px; }
+      .masthead .wrap { padding-top: 22px; padding-bottom: 20px; }
+      .toolbar .wrap { gap: 8px; padding-top: 8px; padding-bottom: 10px; }
+      .stores { width: 100%; gap: 2px; }
+      .store-btn { flex: 1 1 auto; justify-content: center; padding: 9px 4px; gap: 4px; font-size: 15px; }
+      .store-btn span { font-size: 13px; }
+      .find { flex: none; width: 100%; gap: 8px; }
+      .find input, .find select { font-size: 16px; }
+      .find select { width: 158px; padding: 0 6px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 -14px; }
+      .photo { height: 158px; }
+      .rail { padding: 5px 7px 0; }
+      .tag { padding: 6px 7px 5px; gap: 4px; }
+      .now { font-size: 43px; } .now sup { font-size: 21px; }
+      .off { font-size: 19px; padding: 2px 4px 1px; } .was { font-size: 17px; }
+      main.wrap { padding-top: 14px; }
+      .about { padding: 10px 9px 0; } .name { font-size: 15px; }
+    }
   </style>
 </head>
 <body>
-
-  <header>
-    <div class="container">
-      <div class="top-bar">
-        <div>
-          <h1>🛒 Актуальні знижки</h1>
-          <p id="lastUpdated">Завантаження даних...</p>
-        </div>
-        <div class="filters" id="storeFilters">
-          <button data-store="ALL" class="filter-btn active">Всі</button>
-          <button data-store="АТБ" class="filter-btn">АТБ</button>
-          <button data-store="Сільпо" class="filter-btn">Сільпо</button>
-          <button data-store="Фора" class="filter-btn">Фора</button>
-        </div>
-      </div>
-      <div class="controls">
-        <input type="text" id="searchInput" placeholder="Пошук товару (напр. кава, масло, сир)...">
-        <select id="sortSelect">
-          <option value="discount">За розміром знижки (%)</option>
-          <option value="priceAsc">Від дешевших до дорожчих</option>
-          <option value="priceDesc">Від дорожчих до дешевших</option>
-        </select>
-      </div>
+  <header class="masthead">
+    <div class="wrap">
+      <h1>Знижки в АТБ, Сільпо та Форі</h1>
+      <div class="updated" id="lastUpdated"><p>Завантажую ціни…</p></div>
     </div>
   </header>
 
-  <main class="container">
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="stores" id="storeFilters" role="group" aria-label="Магазин">
+        <button class="store-btn" data-store="ALL" aria-pressed="true">Усі <span></span></button>
+        <button class="store-btn" data-store="АТБ" aria-pressed="false">АТБ <span></span></button>
+        <button class="store-btn" data-store="Сільпо" aria-pressed="false">Сільпо <span></span></button>
+        <button class="store-btn" data-store="Фора" aria-pressed="false">Фора <span></span></button>
+      </div>
+      <div class="find">
+        <input type="search" id="searchInput" placeholder="Кава, масло, сир" aria-label="Пошук товару">
+        <select id="sortSelect" aria-label="Порядок товарів">
+          <option value="discount">Більша знижка</option>
+          <option value="priceAsc">Дешевші</option>
+          <option value="priceDesc">Дорожчі</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <p class="count" id="count" aria-live="polite"></p>
     <div id="grid" class="grid"></div>
-    <div id="emptyState" class="empty">Товарів за вашим запитом не знайдено.</div>
+    <div id="emptyState" class="empty" hidden>
+      <h2>Нічого не знайдено</h2>
+      <p>Спробуйте коротше слово або пошукайте в усіх магазинах.</p>
+      <button type="button" id="resetBtn">Показати всі знижки</button>
+    </div>
   </main>
 
   <script>
+    const $ = id => document.getElementById(id);
+    const buttons = [...document.querySelectorAll('.store-btn')];
     let allItems = [];
     let currentStore = 'ALL';
+
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+    const link = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
+    const money = n => n.toFixed(2).split('.');
+    const goods = n => {
+      const a = n % 10, b = n % 100;
+      return n + ' ' + (a === 1 && b !== 11 ? 'товар' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'товари' : 'товарів');
+    };
+
+    function setStatus(lines) {
+      $('lastUpdated').innerHTML = lines.map(l => `<p>${esc(l)}</p>`).join('');
+    }
 
     async function loadData() {
       try {
         const res = await fetch('./discounts.json?t=' + Date.now());
+        if (!res.ok) throw new Error(res.status);
         const data = await res.json();
-        allItems = (data.items || []).filter(item => item.discount > 0 && item.discount < 95 && item.title);
-        document.getElementById('lastUpdated').innerText = `Оновлено: ${data.updatedAt} • Товарів: ${allItems.length}`;
+        allItems = (data.items || []).filter(i => i.discount > 0 && i.discount < 95 && i.title);
+        const time = { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' };
+        const old = Object.entries(data.stores || {})
+          .filter(([, at]) => at < data.updatedAtMs)
+          .map(([store, at]) => `${store}: ціни за ${new Date(at).toLocaleString('uk-UA', time)}`);
+        setStatus([`Ціни оновлено ${String(data.updatedAt || '').replace(/:\d\d$/, '')}`, ...old]);
         render();
       } catch (e) {
-        document.getElementById('lastUpdated').innerText = 'Помилка завантаження discounts.json';
+        setStatus(['Не вдалося завантажити ціни. Перевірте інтернет і оновіть сторінку.']);
       }
+    }
+
+    function card(i) {
+      const [uah, kop] = money(i.newPrice);
+      const photo = i.image
+        ? `<img src="${esc(i.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">`
+        : '<span class="nophoto">Немає фото</span>';
+      return `
+        <a class="item" href="${link(i.url)}" target="_blank" rel="noopener">
+          <div class="photo">${photo}</div>
+          <div class="rail"><div class="tag">
+            <span class="now" aria-label="${uah},${kop} грн">${uah}<sup>${kop}</sup></span>
+            <span class="side">
+              <span class="off">−${Number(i.discount)}%</span>
+              <span class="was" aria-label="було ${money(i.oldPrice).join(',')} грн">${money(i.oldPrice).join(',')}</span>
+            </span>
+          </div></div>
+          <div class="about">
+            <div class="name" title="${esc(i.title)}">${esc(i.title)}</div>
+            <div class="shop shop-${esc(i.store)}">${esc(i.store)}</div>
+          </div>
+        </a>`;
     }
 
     function render() {
-      const query = document.getElementById('searchInput').value.toLowerCase();
-      const sortBy = document.getElementById('sortSelect').value;
-
-      let filtered = allItems.filter(item => {
-        const matchStore = currentStore === 'ALL' || item.store === currentStore;
-        const matchQuery = item.title.toLowerCase().includes(query);
-        return matchStore && matchQuery;
+      const query = $('searchInput').value.trim().toLowerCase();
+      const found = allItems.filter(i => i.title.toLowerCase().includes(query));
+      buttons.forEach(b => {
+        const s = b.dataset.store;
+        b.setAttribute('aria-pressed', s === currentStore);
+        b.querySelector('span').textContent = found.filter(i => s === 'ALL' || i.store === s).length;
       });
 
-      if (sortBy === 'discount') filtered.sort((a, b) => b.discount - a.discount);
-      if (sortBy === 'priceAsc') filtered.sort((a, b) => a.newPrice - b.newPrice);
-      if (sortBy === 'priceDesc') filtered.sort((a, b) => b.newPrice - a.newPrice);
+      const list = found.filter(i => currentStore === 'ALL' || i.store === currentStore);
+      list.sort({
+        discount: (a, b) => b.discount - a.discount,
+        priceAsc: (a, b) => a.newPrice - b.newPrice,
+        priceDesc: (a, b) => b.newPrice - a.newPrice
+      }[$('sortSelect').value]);
 
-      const grid = document.getElementById('grid');
-      const emptyState = document.getElementById('emptyState');
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState.style.display = 'block';
-        return;
-      }
-
-      emptyState.style.display = 'none';
-      grid.innerHTML = filtered.map(item => `
-        <a href="${item.url}" target="_blank" class="card">
-          <div>
-            <div class="card-header">
-              <span class="badge-store store-${item.store}">${item.store}</span>
-              <span class="badge-discount">-${item.discount}%</span>
-            </div>
-            <div class="img-box">
-              <img src="${item.image || 'https://placehold.co/200x200?text=Фото'}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://placehold.co/200x200?text=Фото';" alt="${item.title}" loading="lazy">
-            </div>
-            <div class="title">${item.title}</div>
-          </div>
-          <div class="prices">
-            <span class="new-price">${item.newPrice.toFixed(2)} ₴</span>
-            <span class="old-price">${item.oldPrice.toFixed(2)} ₴</span>
-          </div>
-        </a>
-      `).join('');
+      $('grid').innerHTML = list.map(card).join('');
+      $('count').textContent = list.length ? `${goods(list.length)}, ціни в гривнях` : '';
+      $('emptyState').hidden = list.length > 0;
     }
 
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentStore = btn.dataset.store;
-        render();
-      });
-    });
+    // Якщо фото не завантажилося, показуємо напис замість зламаної картинки
+    $('grid').addEventListener('error', e => {
+      if (e.target.tagName === 'IMG') e.target.outerHTML = '<span class="nophoto">Немає фото</span>';
+    }, true);
 
-    document.getElementById('searchInput').addEventListener('input', render);
-    document.getElementById('sortSelect').addEventListener('change', render);
+    buttons.forEach(b => b.addEventListener('click', () => { currentStore = b.dataset.store; render(); }));
+    $('searchInput').addEventListener('input', render);
+    $('sortSelect').addEventListener('change', render);
+    $('resetBtn').addEventListener('click', () => { currentStore = 'ALL'; $('searchInput').value = ''; render(); });
 
     loadData();
   </script>
