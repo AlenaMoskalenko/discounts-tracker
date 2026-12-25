@@ -28,6 +28,13 @@ async function closePopups(page) {
   } catch (_) {}
 }
 
+// Що саме бачив браузер у момент збою
+async function logFail(name, page, e) {
+  const title = await page.title().catch(() => '?');
+  const body = await page.evaluate(() => document.body?.innerText || '').catch(() => '');
+  console.error(name + ':', e.message.split('\n')[0], '| заголовок:', title, '| текст:', String(body).replace(/\s+/g, ' ').slice(0, 300));
+}
+
 async function scrapeSilpo(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
@@ -54,7 +61,7 @@ async function scrapeSilpo(ctx) {
         items.push({ store: 'Сільпо', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://silpo.ua' + p.href });
       }
     }
-  } catch (e) { console.error('Silpo:', e.message, '| сторінка:', await page.title().catch(() => '?')); } finally { await page.close(); }
+  } catch (e) { await logFail('Silpo', page, e); } finally { await page.close(); }
   return items;
 }
 
@@ -62,7 +69,8 @@ async function scrapeATB(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
     await page.goto('https://www.atbmarket.com/promo/economy', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4000);
+    await page.waitForSelector('.catalog-item .product-price__top', { state: 'attached', timeout: 20000 });
+    await page.waitForTimeout(1000);
     await closePopups(page);
     await scroll(page);
     await page.waitForTimeout(2000);
@@ -114,7 +122,7 @@ async function scrapeATB(ctx) {
         items.push({ store: 'АТБ', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: finalImg, url: 'https://www.atbmarket.com' + p.href });
       }
     }
-  } catch (e) { console.error('ATB:', e.message); } finally { await page.close(); }
+  } catch (e) { await logFail('ATB', page, e); } finally { await page.close(); }
   return items;
 }
 
@@ -122,7 +130,8 @@ async function scrapeFora(ctx) {
   const page = await ctx.newPage(), items = [], seen = new Set();
   try {
     await page.goto('https://fora.ua/all-offers', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await page.waitForTimeout(4500);
+    await page.waitForSelector('.product-list-item__body .current-integer', { state: 'attached', timeout: 20000 });
+    await page.waitForTimeout(1000);
     await closePopups(page);
     await scroll(page);
     const list = await page.evaluate(() => {
@@ -150,16 +159,23 @@ async function scrapeFora(ctx) {
         items.push({ store: 'Фора', title: p.title, oldPrice: p.o, newPrice: p.n, discount: d, image: p.image, url: p.href.startsWith('http') ? p.href : 'https://fora.ua' + p.href });
       }
     }
-  } catch (e) { console.error('Fora:', e.message); } finally { await page.close(); }
+  } catch (e) { await logFail('Fora', page, e); } finally { await page.close(); }
   return items;
 }
 
 // Якщо магазин повернув 0 товарів, пробуємо ще (до 3 разів), але не довше
 // 2,5 хв від старту: весь workflow обмежений 5 хвилинами
 const startedAt = Date.now();
-async function withRetry(name, scrape, ctx) {
+async function withRetry(name, scrape, browser) {
   for (let attempt = 1; ; attempt++) {
+    // Щоразу чистий профіль, щоб невдала сесія не псувала наступну спробу
+    const ctx = await browser.newContext({
+      userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+      viewport: { width: 1366, height: 768 },
+      locale: 'uk-UA'
+    });
     const items = await scrape(ctx);
+    await ctx.close();
     if (items.length > 0) return items;
     const canRetry = attempt < 3 && Date.now() - startedAt < 150000;
     console.error(name + ': 0 товарів, спроба ' + attempt + (canRetry ? ', повторюю' : ', здаюся'));
@@ -168,24 +184,37 @@ async function withRetry(name, scrape, ctx) {
   }
 }
 
+// Якщо магазин так і не відповів, лишаємо його попередні товари (не старші за 2 доби)
+const MAX_STALE_MS = 48 * 3600 * 1000;
+function readPrevious() {
+  try { return JSON.parse(fs.readFileSync('discounts.json', 'utf8')); } catch (_) { return {}; }
+}
+
 async function main() {
   const browser = await chromium.launch({ headless: true });
-  const ctx = await browser.newContext({
-    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-    viewport: { width: 1366, height: 768 },
-    locale: 'uk-UA'
-  });
-
   const [silpo, atb, fora] = [
-    await withRetry('Silpo', scrapeSilpo, ctx),
-    await withRetry('ATB', scrapeATB, ctx),
-    await withRetry('Fora', scrapeFora, ctx)
+    await withRetry('Silpo', scrapeSilpo, browser),
+    await withRetry('ATB', scrapeATB, browser),
+    await withRetry('Fora', scrapeFora, browser)
   ];
   await browser.close();
 
-  const all = [...silpo, ...atb, ...fora].sort((a, b) => b.discount - a.discount);
+  const now = Date.now(), prev = readPrevious(), stores = {}, stale = [];
+  for (const [store, items] of [['Сільпо', silpo], ['АТБ', atb], ['Фора', fora]]) {
+    if (items.length > 0) { stores[store] = now; continue; }
+    const at = prev.stores?.[store];
+    const old = (prev.items || []).filter(i => i.store === store);
+    if (at && old.length > 0 && now - at < MAX_STALE_MS) {
+      stores[store] = at;
+      stale.push(...old);
+      console.error(store + ': показую попередні дані (' + old.length + ')');
+    }
+  }
+  const byDiscount = (a, b) => b.discount - a.discount;
+  const all = [...silpo, ...atb, ...fora].sort(byDiscount); // лише свіжі, вони йдуть у Telegram
+  const site = [...all, ...stale].sort(byDiscount);
   console.log('Зібрано:', { Silpo: silpo.length, ATB: atb.length, Fora: fora.length });
-  fs.writeFileSync('discounts.json', JSON.stringify({ updatedAt: new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' }), count: all.length, items: all }, null, 2));
+  fs.writeFileSync('discounts.json', JSON.stringify({ updatedAt: new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' }), updatedAtMs: now, stores, count: site.length, items: site }, null, 2));
 
   if (TG_BOT_TOKEN && TG_CHAT_ID) {
     let matched = all.filter(i => WATCHLIST.some(w => i.title.toLowerCase().includes(w))).slice(0, 15);
