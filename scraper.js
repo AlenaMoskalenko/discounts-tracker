@@ -124,23 +124,19 @@ async function scrapeFora(ctx) {
     await closePopups(page);
     await scroll(page);
     const list = await page.evaluate(() => {
-      const cards = Array.from(document.querySelectorAll('a[href*="/product/"], .product-card'));
-      return cards.map(el => {
-        const c = el.closest('.product-card') || el.parentElement;
-        const title = c?.querySelector('[class*="title"], h3')?.innerText?.trim() || el.innerText?.trim() || '';
-        const nums = Array.from(c?.querySelectorAll('*') || [])
-          .filter(node => node.children.length === 0 && /[\d]+[.,][\d]{2}/.test(node.innerText))
-          .map(node => parseFloat(node.innerText.replace(/[^\d.,]/g, '').replace(',', '.')))
-          .filter(n => n > 2 && n < 20000);
-        const unique = [...new Set(nums)];
-        const imgs = Array.from(c?.querySelectorAll('img') || []).map(i => i.getAttribute('data-src') || i.src || '').filter(s => s && !s.startsWith('data:') && !s.includes('.svg'));
-        const href = (el.tagName === 'A' ? el : c?.querySelector('a'))?.getAttribute('href') || '';
+      const text = (c, sel) => c.querySelector(sel)?.textContent?.trim() || '';
+      const digits = s => s.replace(/\D/g, '');
+      return Array.from(document.querySelectorAll('.product-list-item__body')).map(c => {
+        // Нова ціна розбита на два елементи: гривні та копійки
+        const n = parseFloat(digits(text(c, '.current-integer')) + '.' + (digits(text(c, '.current-fraction')) || '0')) || 0;
+        const o = parseFloat(text(c, '.old-integer').replace(/[^\d,.]/g, '').replace(',', '.')) || 0;
+        const img = c.querySelector('img.product-list-item__image');
         return {
-          title: title.split('\n')[0],
-          n: unique.length >= 2 ? Math.min(...unique) : 0,
-          o: unique.length >= 2 ? Math.max(...unique) : 0,
-          image: imgs[0] || '',
-          href
+          title: text(c, '.product-title'),
+          n,
+          o,
+          image: img?.getAttribute('data-src') || img?.getAttribute('src') || '',
+          href: c.querySelector('a[href*="/product/"]')?.getAttribute('href') || ''
         };
       });
     });
