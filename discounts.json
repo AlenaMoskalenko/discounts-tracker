@@ -1,6 +1,12 @@
 {
   "updatedAt": "25.12.2026, 16:00:42",
-  "count": 67,
+  "updatedAtMs": 1798207242000,
+  "stores": {
+    "Сільпо": 1798207242000,
+    "АТБ": 1798207242000,
+    "Фора": 1798206880000
+  },
+  "count": 97,
   "items": [
     {
       "store": "Сільпо",
@@ -192,6 +198,24 @@
       "url": "https://silpo.ua/product/zasib-dlia-myttia-posudu-sarmix-active-994528"
     },
     {
+      "store": "Фора",
+      "title": "Майонез Торчин Європейський 72% д/п, 500г",
+      "oldPrice": 108.49,
+      "newPrice": 64.99,
+      "discount": 40,
+      "image": "https://content.fora.ua/sku/ecommerce/102/480x480wwm/1027498_480x480wwm_f865d0b3-f2d2-e403-a9c6-c71942f81128.png",
+      "url": "https://fora.ua/product/maionez-torchyn-yevropeiskyi-72-d-p-1027498"
+    },
+    {
+      "store": "Фора",
+      "title": "Шоколад Kit Kat Hazelnut молочний та чорний, 99г",
+      "oldPrice": 108.9,
+      "newPrice": 64.9,
+      "discount": 40,
+      "image": "https://content.fora.ua/sku/ecommerce/99/480x480wwm/993867_480x480wwm_a1a086b8-3cf9-43ac-c9b7-dab564c44e47.png",
+      "url": "https://fora.ua/product/shokolad-kit-kat-hazelnut-molochnyi-ta-chornyi-993867"
+    },
+    {
       "store": "Сільпо",
       "title": "Ікра лососева Norven зерниста форелі з/б",
       "oldPrice": 659,
@@ -381,6 +405,15 @@
       "url": "https://www.atbmarket.com/product/liker-jagermeister-05l-35"
     },
     {
+      "store": "Фора",
+      "title": "Яблуко Гала відбірне, кг",
+      "oldPrice": 57.9,
+      "newPrice": 39.9,
+      "discount": 31,
+      "image": "https://content.fora.ua/sku/ecommerce/51/480x480wwm/519741_480x480wwm_1129a11c-139e-d95c-36a1-a74e467f26f3.png",
+      "url": "https://fora.ua/product/yabluko-gala-vidbirne-519741"
+    },
+    {
       "store": "Сільпо",
       "title": "Сьомга Master Fish філе шматок слабосолона в/у",
       "oldPrice": 499,
@@ -397,6 +430,15 @@
       "discount": 30,
       "image": "https://images.silpo.ua/v2/products/300x300/origin/672ff61e-e6e7-4d3e-8bae-6232d0436092.png",
       "url": "https://silpo.ua/product/liker-valhalla-herbal-shot-959208"
+    },
+    {
+      "store": "Фора",
+      "title": "Кутя «Козуб продукт» Озима, 0,4кг",
+      "oldPrice": 31.1,
+      "newPrice": 21.9,
+      "discount": 30,
+      "image": "https://content.fora.ua/sku/ecommerce/84/480x480wwm/840545_480x480wwm_b4726bb8-cb2f-1af9-9fc4-de800a69f7d8.png",
+      "url": "https://fora.ua/product/kutia-kozub-produkt-ozyma-840545"
     },
     {
       "store": "Сільпо",
@@ -444,6 +486,15 @@
       "url": "https://www.atbmarket.com/product/viski-05-l-ballantines-finest-40-ob-skbut"
     },
     {
+      "store": "Фора",
+      "title": "Цукор Рідні традиції білий кристалічний, 1кг",
+      "oldPrice": 44.9,
+      "newPrice": 32.9,
+      "discount": 27,
+      "image": "https://content.fora.ua/sku/ecommerce/97/480x480wwm/975357_480x480wwm_d237122c-77f0-1656-56e5-e2b492c7e1db.png",
+      "url": "https://fora.ua/product/tsukor-ridni-tradytsii-bilyi-krystalichnyi-975357"
+    },
+    {
       "store": "Сільпо",
       "title": "Шпроти «Премія»® в олії, ключ",
       "oldPrice": 229,
@@ -471,6 +522,24 @@
       "url": "https://silpo.ua/product/kovbasa-globyno-ukrainska-s-k-v-g-949391"
     },
     {
+      "store": "Фора",
+      "title": "Кукурудза Зірковий вибір цукрова консервована з/б, 420г",
+      "oldPrice": 49.9,
+      "newPrice": 36.9,
+      "discount": 26,
+      "image": "https://content.fora.ua/sku/ecommerce/94/480x480wwm/945363_480x480wwm_07f73ba7-4757-58b1-0b78-a55f990a14a3.png",
+      "url": "https://fora.ua/product/kukurudza-zirkovyi-vybir-tsukrova-konservovana-z-b-945363"
+    },
+    {
+      "store": "Фора",
+      "title": "Вироби макаронні La Pasta ріжки, 400г",
+      "oldPrice": 50.9,
+      "newPrice": 37.9,
+      "discount": 26,
+      "image": "https://content.fora.ua/sku/ecommerce/48/480x480wwm/483550_480x480wwm_a3cab462-4943-8689-5536-8096a36cd282.png",
+      "url": "https://fora.ua/product/vyroby-makaronni-la-pasta-rizhky-483550"
+    },
+    {
       "store": "АТБ",
       "title": "Віскі 0,5л Jack Daniels 40%",
       "oldPrice": 667,
@@ -489,6 +558,15 @@
       "url": "https://www.atbmarket.com/product/liker-05l-jack-daniels-tennessee-honey-35"
     },
     {
+      "store": "Фора",
+      "title": "Яблуко Голден, кг",
+      "oldPrice": 39.9,
+      "newPrice": 29.9,
+      "discount": 25,
+      "image": "https://content.fora.ua/sku/ecommerce/5/480x480wwm/58480_480x480wwm_433e69f6-8014-db9d-7c5c-d79efdcdb42a.png",
+      "url": "https://fora.ua/product/yabluko-golden-58480"
+    },
+    {
       "store": "АТБ",
       "title": "Ковбаски 0,6 кг для гриля #ЦЕМ'ЯСО Мюнхенські свинячі охолоджені газ/упак",
       "oldPrice": 151.8,
@@ -505,6 +583,42 @@
       "discount": 23,
       "image": "https://src.zakaz.atbmarket.com/cache/photos/45305/catalog_list_45305.jpg",
       "url": "https://www.atbmarket.com/product/nastoanka-05l-nemiroff-medova-z-percem-stof-40"
+    },
+    {
+      "store": "Фора",
+      "title": "Оселедець Norsk Delikatesse норвезький молодий слабосолений, 100г",
+      "oldPrice": 29.89,
+      "newPrice": 22.9,
+      "discount": 23,
+      "image": "https://content.fora.ua/sku/ecommerce/54/480x480wwm/549775_480x480wwm_83d2fdd4-c1f0-f790-875d-7c9144546edf.png",
+      "url": "https://fora.ua/product/oseledets-norsk-delikatesse-norvezkyi-molodyi-slabosolenyi-549775"
+    },
+    {
+      "store": "Фора",
+      "title": "Помело, кг",
+      "oldPrice": 109.9,
+      "newPrice": 84.9,
+      "discount": 23,
+      "image": "https://content.fora.ua/sku/ecommerce/83/480x480wwm/837324_480x480wwm_b84f540a-d113-e868-cee5-fdbcc98fb6c3.png",
+      "url": "https://fora.ua/product/pomelo-837324"
+    },
+    {
+      "store": "Фора",
+      "title": "Напій слабоалкогольний «Оболонь» «Бренді Кола» з/б, 0,5л",
+      "oldPrice": 50.9,
+      "newPrice": 39.9,
+      "discount": 22,
+      "image": "https://content.fora.ua/sku/ecommerce/49/480x480wwm/498825_480x480wwm_e1f34fa7-8af4-9668-ce40-2e52e21c178c.png",
+      "url": "https://fora.ua/product/napii-slaboalkogolnyi-obolon-brendi-kola-z-b-498825"
+    },
+    {
+      "store": "Фора",
+      "title": "Бренді Aznauri VS 3 роки, 0,5л",
+      "oldPrice": 249.9,
+      "newPrice": 194.9,
+      "discount": 22,
+      "image": "https://content.fora.ua/sku/ecommerce/101/480x480wwm/1016141_480x480wwm_c6034afc-49cc-25ce-f86e-660bd54d0673.png",
+      "url": "https://fora.ua/product/brendi-aznauri-vs-3-roky-1016141"
     },
     {
       "store": "АТБ",
@@ -534,6 +648,24 @@
       "url": "https://www.atbmarket.com/product/voda-125l-borzomi-mineralna-silnogazovana"
     },
     {
+      "store": "Фора",
+      "title": "Апельсин, кг",
+      "oldPrice": 94.9,
+      "newPrice": 74.9,
+      "discount": 21,
+      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/32546_480x480wwm_e63b4e7a-b472-cc0f-cbc7-7970983a2c33.png",
+      "url": "https://fora.ua/product/apelsyn-32546"
+    },
+    {
+      "store": "Фора",
+      "title": "Вода мінеральна «Карпатська Джерельна» слабогазована, 2л",
+      "oldPrice": 31.5,
+      "newPrice": 24.9,
+      "discount": 21,
+      "image": "https://content.fora.ua/sku/ecommerce/47/480x480wwm/474025_480x480wwm_51ac7f6e-c6db-7636-41d9-13ce45f1c507.png",
+      "url": "https://fora.ua/product/voda-mineralna-karpatska-dzherelna-slabogazovana-474025"
+    },
+    {
       "store": "Сільпо",
       "title": "Авокадо Хасс стиглий",
       "oldPrice": 49.99,
@@ -552,6 +684,15 @@
       "url": "https://silpo.ua/product/napii-na-osnovi-romu-oakheart-original-35-522679"
     },
     {
+      "store": "Фора",
+      "title": "Хліб «Київхліб» тостовий світлий нарізаний, 350г",
+      "oldPrice": 34.5,
+      "newPrice": 27.5,
+      "discount": 20,
+      "image": "https://content.fora.ua/sku/ecommerce/76/480x480wwm/764208_480x480wwm_64bb70c3-4d02-aa56-be85-56bf4468f7e1.png",
+      "url": "https://fora.ua/product/khlib-kyivkhlib-tostovyi-svitlyi-narizanyi-764208"
+    },
+    {
       "store": "Сільпо",
       "title": "Вода мінеральна Borjomi сильногазована",
       "oldPrice": 99,
@@ -559,6 +700,33 @@
       "discount": 19,
       "image": "https://images.silpo.ua/v2/products/300x300/origin/6810aa6e-214a-4811-a2ad-4cbdc75f4ecf.png",
       "url": "https://silpo.ua/product/voda-mineralna-borjomi-sylnogazovana-906"
+    },
+    {
+      "store": "Фора",
+      "title": "Хурма Шарон, кг",
+      "oldPrice": 159.9,
+      "newPrice": 129.9,
+      "discount": 19,
+      "image": "https://content.fora.ua/sku/ecommerce/83/480x480wwm/837334_480x480wwm_178c27fc-7796-653c-9776-d96329652cf2.png",
+      "url": "https://fora.ua/product/khurma-sharon-837334"
+    },
+    {
+      "store": "Фора",
+      "title": "Пиріжок смажений Біляш, 120г",
+      "oldPrice": 26.9,
+      "newPrice": 21.9,
+      "discount": 19,
+      "image": "https://content.fora.ua/sku/ecommerce/84/480x480wwm/843994_480x480wwm_0eb1274f-68d8-e48d-d63d-9e468570af39.png",
+      "url": "https://fora.ua/product/pyrizhok-smazhenyi-biliash-843994"
+    },
+    {
+      "store": "Фора",
+      "title": "Папір туалетний Зірковий вибір рожевий, шт",
+      "oldPrice": 15.9,
+      "newPrice": 12.9,
+      "discount": 19,
+      "image": "https://content.fora.ua/sku/ecommerce/95/480x480wwm/957250_480x480wwm_d64ca570-91d4-c85d-e084-12815b4cc816.png",
+      "url": "https://fora.ua/product/papir-tualetnyi-zirkovyi-vybir-rozhevyi-957250"
     },
     {
       "store": "Сільпо",
@@ -579,6 +747,33 @@
       "url": "https://silpo.ua/product/liker-jack-daniel-s-tennessee-apple-956317"
     },
     {
+      "store": "Фора",
+      "title": "Салат Fit&Easy Smart, 100г",
+      "oldPrice": 54.9,
+      "newPrice": 45.9,
+      "discount": 16,
+      "image": "https://content.fora.ua/sku/ecommerce/98/480x480wwm/984948_480x480wwm_ffdb9c6c-c2dd-fd39-a434-491872ad28b2.png",
+      "url": "https://fora.ua/product/salat-fit-easy-smart-984948"
+    },
+    {
+      "store": "Фора",
+      "title": "Молоко «Галичина» «З чистих Карпат» 2,5%, 900г",
+      "oldPrice": 65.5,
+      "newPrice": 54.9,
+      "discount": 16,
+      "image": "https://content.fora.ua/sku/ecommerce/71/480x480wwm/716286_480x480wwm_b54e667e-4052-6f48-ef90-98ed6224524b.png",
+      "url": "https://fora.ua/product/moloko-galychyna-z-chystykh-karpat-2-5-716286"
+    },
+    {
+      "store": "Фора",
+      "title": "Хліб Київхліб Пшеничний нарізаний, 300г",
+      "oldPrice": 22.9,
+      "newPrice": 19.5,
+      "discount": 15,
+      "image": "https://content.fora.ua/sku/ecommerce/95/480x480wwm/959556_480x480wwm_99b1775e-1ed3-cce7-7f7f-de9409ffebcb.png",
+      "url": "https://fora.ua/product/khlib-kyivkhlib-pshenychnyi-narizanyi-959556"
+    },
+    {
       "store": "Сільпо",
       "title": "Індиче філе охолоджене",
       "oldPrice": 41.9,
@@ -586,6 +781,87 @@
       "discount": 14,
       "image": "https://images.silpo.ua/v2/products/300x300/origin/7ae6214d-8c5a-4020-bf03-cbd1f812ac5a.png",
       "url": "https://silpo.ua/product/indyche-file-okholodzhene-96329"
+    },
+    {
+      "store": "Фора",
+      "title": "Куряча гомілка охолоджена, кг",
+      "oldPrice": 75,
+      "newPrice": 65,
+      "discount": 13,
+      "image": "https://content.fora.ua/sku/ecommerce/6/480x480wwm/63961_480x480wwm_74a5789a-0ca2-dc26-f6a3-ab0143b031e4.png",
+      "url": "https://fora.ua/product/kuriacha-gomilka-okholodzhena-63961"
+    },
+    {
+      "store": "Фора",
+      "title": "Корм для котів Felix Fantastic з індичкою в желе, 85г",
+      "oldPrice": 21.6,
+      "newPrice": 18.9,
+      "discount": 13,
+      "image": "https://content.fora.ua/sku/ecommerce/87/480x480wwm/878790_480x480wwm_0fbf95ec-d65b-7f77-de1f-8b2c4950fb68.png",
+      "url": "https://fora.ua/product/korm-dlia-kotiv-felix-fantastic-z-indychkoiu-v-zhele-878790"
+    },
+    {
+      "store": "Фора",
+      "title": "Виноград Молдова, кг",
+      "oldPrice": 129.9,
+      "newPrice": 114.9,
+      "discount": 12,
+      "image": "https://content.fora.ua/sku/ecommerce/52/480x480wwm/527950_480x480wwm_3fe7d6a4-56fe-f318-8b76-5990322db59c.png",
+      "url": "https://fora.ua/product/vynograd-moldova-527950"
+    },
+    {
+      "store": "Фора",
+      "title": "Вода мінеральна «Моршинська» слабогазована, 1,5л",
+      "oldPrice": 31.3,
+      "newPrice": 27.8,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/39465_480x480wwm_2548ce51-fadc-97f1-b2db-592d1d684993.png",
+      "url": "https://fora.ua/product/voda-mineralna-morshynska-slabogazovana-39465"
+    },
+    {
+      "store": "Фора",
+      "title": "Вода мінеральна «Моршинська» сильногазована, 1,5л",
+      "oldPrice": 31.3,
+      "newPrice": 27.8,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/36629_480x480wwm_9f28dea3-52a4-4526-91f0-ae6997564684.png",
+      "url": "https://fora.ua/product/voda-mineralna-morshynska-sylnogazovana-36629"
+    },
+    {
+      "store": "Фора",
+      "title": "Яйця курячі Зірковий вибір С0, 10шт",
+      "oldPrice": 71.9,
+      "newPrice": 63.9,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/94/480x480wwm/949694_480x480wwm_13f7c6e2-3761-3d38-6e8c-8353cf80e07b.png",
+      "url": "https://fora.ua/product/yaitsia-kuriachi-zirkovyi-vybir-s0-949694"
+    },
+    {
+      "store": "Фора",
+      "title": "Корм Gourmet Gold з тунцем з/б, 85г",
+      "oldPrice": 33.6,
+      "newPrice": 29.9,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/9/480x480wwm/94345_480x480wwm_fa80dcc4-c76d-b4a4-6317-34251c33900f.png",
+      "url": "https://fora.ua/product/korm-gourmet-gold-z-tuntsem-z-b-94345"
+    },
+    {
+      "store": "Фора",
+      "title": "Корм Gourmet Gold з куркою, 85г",
+      "oldPrice": 33.6,
+      "newPrice": 29.9,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/9/480x480wwm/94343_480x480wwm_3c370dd4-f86a-3f3f-f9c7-7718b6d47371.png",
+      "url": "https://fora.ua/product/korm-gourmet-gold-z-kurkoiu-94343"
+    },
+    {
+      "store": "Фора",
+      "title": "Грейпфрут, кг",
+      "oldPrice": 89.9,
+      "newPrice": 79.9,
+      "discount": 11,
+      "image": "https://content.fora.ua/sku/ecommerce/3/480x480wwm/32549_480x480wwm_3f227640-ef5c-2454-4198-7232936c7ebe.png",
+      "url": "https://fora.ua/product/greipfrut-32549"
     },
     {
       "store": "Сільпо",
